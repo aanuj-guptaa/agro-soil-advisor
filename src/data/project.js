@@ -15,8 +15,8 @@ export const MENTORS = [
 ]
 
 export const TEAM = [
-  { name: 'Jashan Aggarwal', roll: '102303333', role: 'Dataset preparation and model integration', area: 'Data · ML' },
   { name: 'Anuj Gupta', roll: '102303309', role: 'Frontend development, UI/UX design and testing', area: 'Frontend' },
+  { name: 'Jashan Aggarwal', roll: '102303333', role: 'Dataset preparation and model integration', area: 'Data · ML' },
   { name: 'Tanishak Bansal', roll: '102303398', role: 'Machine learning model development and training', area: 'ML' },
   { name: 'Rakshit Bhadu', roll: '102303023', role: 'Data collection, EDA, soil and agro-climatic zones', area: 'Data' },
   { name: 'Apurv Sharma', roll: '102483087', role: 'Backend API development (Flask / FastAPI)', area: 'Backend' },
