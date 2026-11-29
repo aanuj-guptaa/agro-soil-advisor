@@ -72,3 +72,25 @@ export const DISTRICTS = [
 
 export const districtById = (id) => DISTRICTS.find((d) => d.id === id)
 export const zoneOf = (districtId) => ZONES[districtById(districtId)?.zone]
+
+const toRad = (x) => (x * Math.PI) / 180
+/** Great-circle distance in km. */
+export function distanceKm(a, b) {
+  const dLat = toRad(b.lat - a.lat)
+  const dLon = toRad(b.lon - a.lon)
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLon / 2) ** 2
+  return 6371 * 2 * Math.asin(Math.sqrt(h))
+}
+
+/** District whose headquarters is closest to a point, with the distance in km. */
+export function nearestDistrict(point) {
+  let best = null
+  for (const d of DISTRICTS) {
+    const km = distanceKm(point, d)
+    if (!best || km < best.km) best = { district: d, km }
+  }
+  return best
+}
+
+// Beyond this distance from the nearest district HQ we assume the user is outside Punjab.
+export const MAX_FIELD_KM = 60

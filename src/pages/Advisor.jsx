@@ -5,7 +5,10 @@ import { EASE } from '../components/Motion'
 import { Arrow } from '../components/Nav'
 import PunjabMap from '../components/PunjabMap'
 import { SoilGauge } from '../components/SoilGauge'
-import { DISTRICTS, ZONES, districtById } from '../data/regions'
+import { CropWindow, CropWindowLine } from '../components/CropWindow'
+import LiveWeather from '../components/LiveWeather'
+import { DISTRICTS, MAX_FIELD_KM, ZONES, districtById, nearestDistrict } from '../data/regions'
+import { getPosition } from '../lib/geo'
 import { SOIL_FIELDS, WEATHER_FIELDS, validate } from '../data/soil'
 import { IS_SAMPLE_ENGINE, recommend } from '../lib/engine'
 import { useScrollTo } from '../lib/scroll'
@@ -61,7 +64,90 @@ const pane = {
 
 /* ───────────────────────── Step 1 ───────────────────────── */
 
-function RegionStep({ district, setDistrict, onNext }) {
+function PinIcon({ className = 'h-4 w-4' }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+      <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 1 1 13 0c0 4.9-6.5 11-6.5 11Z" />
+      <circle cx="12" cy="10" r="2.3" />
+    </svg>
+  )
+}
+
+function LocateBox({ field, district, onLocate }) {
+  const [geo, setGeo] = useState({ state: 'idle', msg: '' })
+
+  async function locate() {
+    setGeo({ state: 'locating', msg: '' })
+    try {
+      const pos = await getPosition()
+      const near = nearestDistrict(pos)
+      if (near.km > MAX_FIELD_KM) {
+        setGeo({
+          state: 'error',
+          msg: `You seem to be outside Punjab (${Math.round(near.km)} km from ${near.district.name}). Pick your district below instead.`,
+        })
+        return
+      }
+      onLocate({ ...pos, km: Math.round(near.km) }, near.district.id)
+      setGeo({ state: 'idle', msg: '' })
+    } catch (e) {
+      setGeo({ state: 'error', msg: e.message })
+    }
+  }
+
+  const d = district ? districtById(district) : null
+  return (
+    <div className="mb-6">
+      <button
+        onClick={locate}
+        disabled={geo.state === 'locating'}
+        className="group flex w-full items-center justify-between gap-3 rounded-xl border border-ink bg-paper px-4 py-3.5 text-left transition-colors hover:bg-ink hover:text-paper disabled:opacity-60"
+      >
+        <span className="flex items-center gap-3">
+          <span className="relative grid h-8 w-8 place-items-center rounded-full bg-leaf text-paper">
+            {geo.state === 'locating' && (
+              <motion.span
+                className="absolute inset-0 rounded-full border-2 border-leaf"
+                animate={{ scale: [1, 1.7], opacity: [0.8, 0] }}
+                transition={{ duration: 1.2, repeat: Infinity }}
+              />
+            )}
+            <PinIcon />
+          </span>
+          <span>
+            <span className="block text-lg leading-tight">{geo.state === 'locating' ? 'Finding your field…' : field ? 'Update my location' : 'Use my location'}</span>
+            <span className="block text-sm opacity-60">Exact weather for your field, district picked for you</span>
+          </span>
+        </span>
+        <Arrow className="transition-transform group-hover:translate-x-1" />
+      </button>
+
+      <AnimatePresence>
+        {geo.state === 'error' && (
+          <motion.p initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }} exit={{ opacity: 0, height: 0 }} className="mt-2 text-sm text-clay">
+            {geo.msg}
+          </motion.p>
+        )}
+        {field && d && geo.state !== 'error' && (
+          <motion.p
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: 'auto' }}
+            exit={{ opacity: 0, height: 0 }}
+            className="mt-2 font-mono text-[0.68rem] leading-relaxed text-muted"
+          >
+            Located at {field.lat.toFixed(4)}, {field.lon.toFixed(4)} (±{field.accuracy} m) · {field.km} km from {d.name} HQ
+          </motion.p>
+        )}
+      </AnimatePresence>
+
+      <div className="mt-6 flex items-center gap-3 text-sm text-muted">
+        <span className="h-px flex-1 bg-line" /> or choose a district <span className="h-px flex-1 bg-line" />
+      </div>
+    </div>
+  )
+}
+
+function RegionStep({ district, setDistrict, field, onLocate, onNext }) {
   const [q, setQ] = useState('')
   const d = district ? districtById(district) : null
   const zone = d ? ZONES[d.zone] : null
@@ -80,6 +166,7 @@ function RegionStep({ district, setDistrict, onNext }) {
       </div>
 
       <div className="lg:col-span-5">
+        <LocateBox field={field} district={district} onLocate={onLocate} />
         <label className="block">
           <span className="eyebrow text-muted">Search district</span>
           <input
@@ -120,7 +207,14 @@ function RegionStep({ district, setDistrict, onNext }) {
               className="mt-6 overflow-hidden rounded-2xl border border-line bg-paper"
             >
               <div className="p-5">
-                <span className="eyebrow text-muted">Selected</span>
+                <span className="flex items-center justify-between">
+                  <span className="eyebrow text-muted">Selected</span>
+                  {field && (
+                    <span className="flex items-center gap-1 rounded-full bg-leaf px-2.5 py-1 font-mono text-[0.6rem] text-paper">
+                      <PinIcon className="h-3 w-3" /> from your location
+                    </span>
+                  )}
+                </span>
                 <p className="mt-1 font-display text-3xl">{d.name}</p>
               </div>
               <div className="flex items-center justify-between gap-4 px-5 py-4" style={{ background: zone.hex }}>
@@ -221,8 +315,9 @@ function NumberField({ field, value, onChange, error, showError }) {
   )
 }
 
-function WeatherPanel({ district, weather, setWeather }) {
+function WeatherPanel({ district, place, gps, weather, setWeather }) {
   const d = districtById(district)
+  const at = `${place.lat},${place.lon}`
   const [state, setState] = useState(weather.source === 'manual' ? 'manual' : weather.temperature !== '' ? 'live' : 'loading')
   const [err, setErr] = useState('')
 
@@ -230,8 +325,8 @@ function WeatherPanel({ district, weather, setWeather }) {
     setState('loading')
     setErr('')
     try {
-      const w = await fetchWeather(d)
-      setWeather({ temperature: String(w.temperature), humidity: String(w.humidity), rainfall: String(w.rainfall), source: 'live', observedAt: w.observedAt })
+      const w = await fetchWeather(place)
+      setWeather({ temperature: String(w.temperature), humidity: String(w.humidity), rainfall: String(w.rainfall), source: 'live', observedAt: w.observedAt, at })
       setState('live')
     } catch (e) {
       setErr(e.name === 'AbortError' ? 'The weather service took too long to respond.' : 'Couldn’t reach the weather service.')
@@ -241,17 +336,20 @@ function WeatherPanel({ district, weather, setWeather }) {
   }
 
   useEffect(() => {
-    if (weather.source && weather.temperature !== '' && weather.district === district) return
+    if (weather.source && weather.temperature !== '' && (weather.at === at || weather.source === 'manual')) return
     load()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [district])
+  }, [at])
 
   const editable = state === 'manual' || state === 'error'
 
   return (
     <div className="rounded-[28px] border border-line bg-paper-2 p-6 md:p-8">
       <div className="flex items-center justify-between">
-        <span className="eyebrow text-muted">Weather · {d.name}</span>
+        <span className="eyebrow flex items-center gap-1.5 text-muted">
+          {gps && <PinIcon className="h-3.5 w-3.5" />}
+          Weather · {gps ? `your field near ${d.name}` : d.name}
+        </span>
         <span
           className={`flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-[0.62rem] ${
             state === 'live' ? 'bg-leaf text-paper' : state === 'loading' ? 'bg-paper-3 text-ink-2' : 'bg-wheat-light text-ink'
@@ -297,7 +395,9 @@ function WeatherPanel({ district, weather, setWeather }) {
 
       <div className="mt-5 flex flex-wrap items-center justify-between gap-3 text-sm">
         <span className="text-muted">
-          {state === 'live' ? 'Source: Open-Meteo, current conditions and last 30 days of rain.' : 'Values you enter are used as-is.'}
+          {state === 'live'
+            ? `Source: Open-Meteo for ${gps ? 'your exact location' : `${d.name} district HQ`}, current conditions and last 30 days of rain.`
+            : 'Values you enter are used as-is.'}
         </span>
         <span className="flex gap-4">
           {state === 'live' && (
@@ -316,7 +416,7 @@ function WeatherPanel({ district, weather, setWeather }) {
   )
 }
 
-function InputStep({ district, soil, setSoil, weather, setWeather, onBack, onNext }) {
+function InputStep({ district, place, gps, soil, setSoil, weather, setWeather, onBack, onNext }) {
   const [tried, setTried] = useState(false)
   const errors = Object.fromEntries(SOIL_FIELDS.map((f) => [f.key, validate(f, soil[f.key])]))
   const wErrors = Object.fromEntries(WEATHER_FIELDS.map((f) => [f.key, validate(f, weather[f.key])]))
@@ -354,7 +454,7 @@ function InputStep({ district, soil, setSoil, weather, setWeather, onBack, onNex
       </div>
 
       <div className="space-y-6 lg:col-span-5">
-        <WeatherPanel district={district} weather={weather} setWeather={setWeather} />
+        <WeatherPanel district={district} place={place} gps={gps} weather={weather} setWeather={setWeather} />
         {tried && !valid && <p className="text-sm text-clay">Some values are missing or out of range. Check the highlighted fields.</p>}
         <div className="flex gap-3">
           <button onClick={onBack} className="rounded-full border border-line px-6 py-4 transition-colors hover:border-ink">
@@ -421,7 +521,7 @@ function Analysing({ district }) {
   )
 }
 
-function ResultStep({ district, soil, weather, results, loading, onEdit, onRestart }) {
+function ResultStep({ district, place, field, soil, weather, results, loading, onEdit, onRestart }) {
   const d = districtById(district)
   const zone = ZONES[d.zone]
   if (loading || !results) return <Analysing district={district} />
@@ -503,6 +603,7 @@ function ResultStep({ district, soil, weather, results, loading, onEdit, onResta
               </ul>
             </div>
           </div>
+          <CropWindow crop={top.crop} />
         </motion.article>
 
         <ol className="mt-4 space-y-3">
@@ -534,14 +635,17 @@ function ResultStep({ district, soil, weather, results, loading, onEdit, onResta
                 Good fit on {r.supports.map(lower).join(' and ')}
                 {r.limits.length ? `, but ${r.limits.map((l) => `${lower(l.label)} is ${l.direction}`).join(', ')}` : ''}.
               </p>
+              <CropWindowLine crop={r.crop} />
             </motion.li>
           ))}
         </ol>
       </div>
 
       <aside className="space-y-4 lg:col-span-4">
+        <LiveWeather place={place} gps={!!field} />
+
         <div className="rounded-2xl border border-line bg-paper-2 p-5">
-          <span className="eyebrow text-muted">Your field</span>
+          <span className="eyebrow text-muted">Your field · values used</span>
           <p className="mt-2 font-display text-2xl">{d.name}</p>
           <span className="mt-2 inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm" style={{ background: zone.hex }}>
             {zone.name}
@@ -557,7 +661,12 @@ function ResultStep({ district, soil, weather, results, loading, onEdit, onResta
               </div>
             ))}
           </dl>
-          <p className="mt-3 font-mono text-[0.62rem] text-muted">Weather: {weather.source === 'live' ? 'live, Open-Meteo' : 'entered manually'}</p>
+          <p className="mt-3 font-mono text-[0.62rem] leading-relaxed text-muted">
+            Weather: {weather.source === 'live' ? 'live, Open-Meteo' : 'entered manually'}
+            <br />
+            Location:{' '}
+            {field ? `GPS ${field.lat.toFixed(3)}, ${field.lon.toFixed(3)} (±${field.accuracy} m)` : `${d.name} district HQ`}
+          </p>
         </div>
 
         <div className="grid grid-cols-2 gap-3">
@@ -602,6 +711,7 @@ export default function Advisor() {
   const [step, setStep] = useState(0)
   const [maxStep, setMaxStep] = useState(0)
   const [district, setDistrict] = useState(null)
+  const [field, setField] = useState(null) // exact GPS point, when the user shares it
   const [soil, setSoil] = useState(emptySoil)
   const [weather, setWeather] = useState(emptyWeather)
   const [results, setResults] = useState(null)
@@ -615,13 +725,25 @@ export default function Advisor() {
   }
 
   function chooseDistrict(id) {
-    if (id !== district) {
+    if (id !== district || field) {
       setWeather({ ...emptyWeather })
       setResults(null)
       setMaxStep(0)
     }
+    setField(null)
     setDistrict(id)
   }
+
+  function locateField(pos, id) {
+    setWeather({ ...emptyWeather })
+    setResults(null)
+    setMaxStep(0)
+    setField(pos)
+    setDistrict(id)
+  }
+
+  const dd = district ? districtById(district) : null
+  const place = dd ? (field ? { ...dd, lat: field.lat, lon: field.lon } : dd) : null
 
   async function run() {
     go(2)
@@ -640,6 +762,7 @@ export default function Advisor() {
 
   function restart() {
     setDistrict(null)
+    setField(null)
     setSoil(emptySoil)
     setWeather({ ...emptyWeather })
     setResults(null)
@@ -671,10 +794,12 @@ export default function Advisor() {
 
         <AnimatePresence mode="wait">
           <motion.section key={step} {...pane}>
-            {step === 0 && <RegionStep district={district} setDistrict={chooseDistrict} onNext={() => go(1)} />}
+            {step === 0 && <RegionStep district={district} setDistrict={chooseDistrict} field={field} onLocate={locateField} onNext={() => go(1)} />}
             {step === 1 && (
               <InputStep
                 district={district}
+                place={place}
+                gps={!!field}
                 soil={soil}
                 setSoil={setSoil}
                 weather={{ ...weather, district }}
@@ -686,6 +811,8 @@ export default function Advisor() {
             {step === 2 && (
               <ResultStep
                 district={district}
+                place={place}
+                field={field}
                 soil={soil}
                 weather={weather}
                 results={results}

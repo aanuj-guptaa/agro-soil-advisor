@@ -1,5 +1,5 @@
-import { motion } from 'framer-motion'
-import { useEffect, useState } from 'react'
+import { motion, useInView } from 'framer-motion'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Arrow } from '../components/Nav'
 import { CountUp, EASE, Magnetic, MaskLines, Reveal, ScrollInk } from '../components/Motion'
@@ -107,46 +107,108 @@ function Hero() {
         </div>
       </div>
 
-      <div className="border-y border-line">
-        <dl className="mx-auto grid max-w-[1320px] grid-cols-2 md:grid-cols-4">
-          {[
-            [DISTRICTS.length, 'districts covered'],
-            [3, 'agro-climatic zones'],
-            [7, 'soil and weather inputs'],
-            [5, 'ranked crops per query'],
-          ].map(([n, l], i) => (
-            <div
-              key={l}
-              className={`px-5 py-7 md:px-10 ${i % 2 ? 'border-l' : ''} ${i > 1 ? 'border-t md:border-t-0' : ''} ${i === 2 ? 'md:border-l' : ''} border-line`}
-            >
-              <dt className="font-display text-5xl leading-none md:text-6xl">
-                <CountUp to={n} duration={1.4} />
-              </dt>
-              <dd className="mt-2 text-sm text-muted">{l}</dd>
-            </div>
-          ))}
-        </dl>
+      <div className="mx-auto max-w-[1320px] px-5 pb-4 md:px-10 md:pb-6">
+        <Reveal>
+          <p className="max-w-[60rem] font-display text-[1.65rem] leading-[1.3] text-ink-2 md:text-[2.3rem]">
+            Built for <Figure n={DISTRICTS.length} /> districts across <Figure n={3} /> agro-climatic zones. You give it{' '}
+            <Figure n={7} /> readings from your soil card and the sky, and it hands back <Figure n={5} /> crops, best first.
+          </p>
+        </Reveal>
       </div>
     </section>
   )
 }
 
-function Marquee() {
-  const names = DISTRICTS.map((d) => d.name)
-  const row = [...names, ...names]
+/** A number set inside running text, counted up when it scrolls in. */
+function Figure({ n }) {
+  const ref = useRef(null)
+  const seen = useInView(ref, { once: true, amount: 0.5 })
   return (
-    <div className="overflow-hidden border-b border-line py-5" aria-hidden="true">
-      <div className="marquee-track flex w-max items-center gap-8 whitespace-nowrap">
-        {row.map((n, i) => (
-          <span key={i} className="flex items-center gap-8 font-display text-2xl text-ink/80 md:text-3xl">
-            {n}
-            <svg viewBox="0 0 10 10" className="h-2.5 w-2.5 text-wheat" fill="currentColor">
-              <path d="M5 0 L6.2 3.8 L10 5 L6.2 6.2 L5 10 L3.8 6.2 L0 5 L3.8 3.8Z" />
-            </svg>
-          </span>
-        ))}
-      </div>
-    </div>
+    <span ref={ref} className="relative inline-block text-leaf">
+      <CountUp to={n} duration={1.4} />
+      <svg viewBox="0 0 60 8" preserveAspectRatio="none" className="absolute -bottom-1.5 left-[-6%] h-2.5 w-[112%] text-wheat" aria-hidden="true">
+        <motion.path
+          d="M1 5 C 14 2, 30 7, 44 3.5 S 56 4, 59 3"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.4"
+          strokeLinecap="round"
+          vectorEffect="non-scaling-stroke"
+          initial={{ pathLength: 0 }}
+          animate={seen ? { pathLength: 1 } : {}}
+          transition={{ duration: 0.9, delay: 0.6, ease: EASE }}
+        />
+      </svg>
+    </span>
+  )
+}
+
+/** Small line drawings for the three problems; they draw themselves in on scroll. */
+function NeedSketch({ kind }) {
+  const draw = (delay = 0) => ({
+    initial: { pathLength: 0 },
+    whileInView: { pathLength: 1 },
+    viewport: { once: true, amount: 0.8 },
+    transition: { duration: 1.4, delay, ease: EASE },
+  })
+  const stroke = { fill: 'none', stroke: 'currentColor', strokeWidth: 1.6, strokeLinecap: 'round', strokeLinejoin: 'round' }
+  return (
+    <svg viewBox="0 0 120 80" className="h-20 w-[7.5rem] text-ink" aria-hidden="true">
+      {kind === 0 && (
+        <>
+          {/* tipped scale: N P K pan heavy, the other light */}
+          <motion.path {...stroke} {...draw()} d="M60 10 V68 M44 70 H76" />
+          <motion.path {...stroke} {...draw(0.2)} d="M22 22 L98 36" />
+          <motion.path {...stroke} {...draw(0.4)} d="M22 22 L12 44 H34 Z M98 36 L88 56 H110 Z" />
+          <motion.circle cx="60" cy="10" r="3" fill="#D8A23E" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ delay: 0.9 }} />
+          <text x="99" y="52" textAnchor="middle" fontSize="9" fontFamily="IBM Plex Mono" fill="#B4623F">NPK</text>
+        </>
+      )}
+      {kind === 1 && (
+        <>
+          {/* well with the water line dropping */}
+          <motion.path {...stroke} {...draw()} d="M34 12 V70 H86 V12" />
+          <motion.path {...stroke} {...draw(0.3)} d="M28 12 H92" />
+          {[30, 42].map((y, k) => (
+            <motion.path key={y} d={`M38 ${y} H82`} fill="none" stroke="currentColor" strokeOpacity="0.25" strokeWidth="1.2" strokeDasharray="3 4" {...draw(0.5 + k * 0.1)} />
+          ))}
+          <motion.path
+            d="M38 58 C 48 55, 56 61, 66 58 S 78 56, 82 58"
+            fill="none"
+            stroke="#5C8FB8"
+            strokeWidth="2"
+            strokeLinecap="round"
+            initial={{ y: -28, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            viewport={{ once: true, amount: 0.8 }}
+            transition={{ duration: 2, delay: 0.6, ease: EASE }}
+          />
+          <motion.path {...stroke} stroke="#B4623F" {...draw(1.2)} d="M100 26 V54 M95 48 L100 54 L105 48" />
+        </>
+      )}
+      {kind === 2 && (
+        <>
+          {/* one message, copied to every field */}
+          <motion.path {...stroke} {...draw()} d="M8 14 H46 V36 H24 L16 44 V36 H8 Z" />
+          <motion.path {...stroke} strokeOpacity="0.45" {...draw(0.2)} d="M15 22 H39 M15 28 H32" />
+          {[0, 1, 2].map((k) => (
+            <g key={k}>
+              <motion.path {...stroke} strokeOpacity="0.5" strokeDasharray="2 4" {...draw(0.5 + k * 0.15)} d={`M50 26 C 66 26, 70 ${22 + k * 20}, 82 ${22 + k * 20}`} />
+              <motion.rect
+                x="86"
+                y={14 + k * 20}
+                width="26"
+                height="15"
+                rx="2"
+                {...stroke}
+                {...draw(0.8 + k * 0.15)}
+              />
+              <motion.path {...stroke} strokeOpacity="0.4" {...draw(1 + k * 0.15)} d={`M90 ${20 + k * 20} H107 M90 ${24 + k * 20} H101`} />
+            </g>
+          ))}
+        </>
+      )}
+    </svg>
   )
 }
 
@@ -171,13 +233,12 @@ function Problem() {
         </div>
       </div>
 
-      <div className="mt-20 grid gap-px overflow-hidden rounded-[28px] border border-line bg-line md:grid-cols-3">
+      <div className="mt-20 grid gap-x-14 gap-y-16 md:mt-28 md:grid-cols-3">
         {NEEDS.map((n, i) => (
-          <Reveal key={n.no} delay={i * 0.1} className="group relative bg-paper p-8 md:p-10">
-            <span className="font-mono text-sm text-muted">{n.no}</span>
-            <h3 className="mt-10 text-2xl leading-tight md:text-[1.75rem]">{n.title}</h3>
-            <p className="mt-4 leading-relaxed text-ink-2">{n.body}</p>
-            <span className="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-wheat transition-transform duration-700 ease-[var(--ease-out-soft)] group-hover:scale-x-100" />
+          <Reveal key={n.no} delay={i * 0.12} className={i === 1 ? 'md:mt-20' : i === 2 ? 'md:mt-40' : ''}>
+            <NeedSketch kind={i} />
+            <h3 className="mt-6 text-[1.7rem] leading-tight md:text-[2rem]">{n.title}</h3>
+            <p className="mt-4 max-w-[26rem] leading-relaxed text-ink-2">{n.body}</p>
           </Reveal>
         ))}
       </div>
@@ -488,39 +549,43 @@ function Team() {
           Department.
         </SectionHead>
 
-        <div className="mt-16 grid gap-px overflow-hidden rounded-[28px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-          {TEAM.map((m, i) => (
-            <Reveal key={m.roll} delay={(i % 3) * 0.08} className="group bg-paper p-7">
-              <div className="flex items-start justify-between">
-                <span className="grid h-14 w-14 place-items-center rounded-full bg-paper-3 font-display text-xl transition-colors duration-500 group-hover:bg-wheat">
-                  {m.name
-                    .split(' ')
-                    .map((p) => p[0])
-                    .join('')}
-                </span>
-                <span className="font-mono text-[0.68rem] text-muted">{m.roll}</span>
-              </div>
-              <p className="mt-8 font-display text-2xl">{m.name}</p>
-              <p className="mt-2 text-ink-2">{m.role}</p>
-              <span className="mt-5 inline-block rounded-full border border-line px-2.5 py-1 font-mono text-[0.65rem] text-muted">
-                {m.area}
-              </span>
-            </Reveal>
-          ))}
-          <Reveal delay={0.16} className="flex flex-col justify-between bg-ink p-7 text-paper">
-            <span className="eyebrow text-paper/50">Mentors</span>
-            <div className="mt-8 space-y-6">
+        <div className="mt-16 grid gap-12 md:mt-24 lg:grid-cols-12">
+          <Reveal className="lg:col-span-4">
+            <span className="eyebrow text-muted">Guided by</span>
+            <div className="mt-6 space-y-7">
               {MENTORS.map((m) => (
                 <div key={m.name}>
-                  <p className="font-display text-2xl">{m.name}</p>
-                  <p className="text-paper/60">
-                    {m.title} · {m.role}
+                  <p className="font-display text-[1.9rem] leading-tight">{m.name}</p>
+                  <p className="mt-1 text-ink-2">
+                    {m.title}, {m.role.toLowerCase()}
                   </p>
                 </div>
               ))}
             </div>
-            <p className="mt-8 text-sm text-paper/50">CSED, TIET Patiala</p>
+            <p className="mt-7 max-w-xs text-sm leading-relaxed text-muted">
+              Computer Science and Engineering Department, Thapar Institute of Engineering and Technology, Patiala
+            </p>
           </Reveal>
+
+          <ul className="lg:col-span-8">
+            {TEAM.map((m, i) => (
+              <Reveal
+                as="li"
+                key={m.roll}
+                delay={i * 0.06}
+                className="group grid grid-cols-[1fr_auto] items-baseline gap-x-6 gap-y-1 border-t border-ink/15 py-6 last:border-b md:grid-cols-[minmax(0,15rem)_1fr_auto]"
+              >
+                <span className="font-display text-[1.65rem] leading-tight transition-transform duration-500 ease-[var(--ease-out-soft)] group-hover:translate-x-2">
+                  {m.name}
+                </span>
+                <span className="order-3 col-span-2 text-ink-2 md:order-none md:col-span-1">{m.role}</span>
+                <span className="text-right font-mono text-[0.68rem] text-muted">
+                  <span className="text-ink transition-colors group-hover:text-leaf">{m.area}</span>
+                  <span className="block">{m.roll}</span>
+                </span>
+              </Reveal>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
@@ -570,7 +635,6 @@ export default function Home() {
   return (
     <main>
       <Hero />
-      <Marquee />
       <Problem />
       <Zones />
       <Method />

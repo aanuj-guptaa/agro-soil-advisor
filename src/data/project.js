@@ -11,7 +11,7 @@ export const PROJECT = {
 
 export const MENTORS = [
   { name: 'Dr. Rinkle Rani', title: 'Professor', role: 'Mentor' },
-  { name: 'Dr. Nidhi Kalra', title: 'Assistant Professor', role: 'Co-mentor' },
+  { name: 'Dr. Nidhi Kalra', title: 'Associate Professor', role: 'Co-mentor' },
 ]
 
 export const TEAM = [
