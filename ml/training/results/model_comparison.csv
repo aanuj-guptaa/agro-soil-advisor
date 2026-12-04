@@ -1,0 +1,8 @@
+model,cv_accuracy,cv_accuracy_sd,cv_f1_macro,cv_top3,test_accuracy,test_f1_macro,test_top3,train_seconds
+Random Forest,0.9222,0.0041,0.9221,0.9985,0.9122,0.9116,0.9994,1.9
+Gradient Boosting,0.9164,0.0037,0.9164,0.9979,0.9128,0.9121,0.9972,65.0
+Logistic Regression,0.9154,0.0074,0.9152,0.9988,0.9083,0.9074,0.9994,1.5
+Support Vector Machine,0.9115,0.0054,0.9114,0.998,0.9061,0.9059,0.9978,5.4
+k-Nearest Neighbours,0.8959,0.0072,0.8956,0.9958,0.8889,0.8883,0.9944,0.6
+Decision Tree,0.8915,0.0063,0.8915,0.9693,0.9017,0.9016,0.9744,0.2
+Naive Bayes,0.8264,0.0102,0.8107,0.9947,0.8272,0.8115,0.9972,0.0

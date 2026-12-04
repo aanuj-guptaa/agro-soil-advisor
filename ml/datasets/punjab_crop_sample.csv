@@ -1,0 +1,1201 @@
+district,zone,season,N,P,K,temperature,humidity,ph,rainfall,label
+Jalandhar,Central plain,Kharif,26,56,20,32.56,63.98,7.08,294.83,mungbean
+Patiala,Central plain,Rabi,131,78,112,14.53,63.61,6.26,104.27,potato
+Jalandhar,Central plain,Kharif,102,42,38,24.91,80.7,7.04,436.88,maize
+Bathinda,South-western,Kharif,54,34,11,38.5,49.5,7.88,153.9,bajra
+Hoshiarpur,Sub-mountainous,Rabi,20,65,38,19.8,45.4,6.86,84.87,chickpea
+Sri Muktsar Sahib,South-western,Rabi,62,41,16,18.21,50.73,7.92,34.5,mustard
+Sri Muktsar Sahib,South-western,Rabi,24,58,13,21.57,37.59,7.73,64.42,chickpea
+Tarn Taran,Central plain,Kharif,22,55,30,29.17,53.88,6.64,437.61,groundnut
+Ferozepur,South-western,Rabi,19,70,8,19.5,45.4,7.73,50.17,chickpea
+Fazilka,South-western,Rabi,80,37,17,22.3,43.61,8.27,39.82,barley
+Kapurthala,Central plain,Kharif,108,51,44,27.98,70.13,6.56,501.75,maize
+Mansa,South-western,Rabi,78,32,13,17.09,47.57,8.04,89.48,mustard
+SAS Nagar,Sub-mountainous,Rabi,129,74,119,17.65,69.58,5.83,75.33,potato
+Fatehgarh Sahib,Central plain,Kharif,106,40,44,29.31,85.77,6.51,557.55,rice
+Ferozepur,South-western,Kharif,20,45,14,35.93,73.86,7.48,209.04,mungbean
+Amritsar,Central plain,Kharif,27,41,24,32.03,71.92,6.65,323.71,mungbean
+Hoshiarpur,Sub-mountainous,Kharif,129,62,57,26.02,73.2,6.75,1411.18,sugarcane
+Hoshiarpur,Sub-mountainous,Kharif,18,49,37,29.8,60.7,6.21,571.94,groundnut
+Moga,Central plain,Kharif,21,48,30,27.99,64.68,6.99,552.96,groundnut
+Barnala,Central plain,Rabi,119,60,41,15.82,56.41,7.82,91.33,wheat
+Bathinda,South-western,Rabi,82,34,8,16.97,47.21,8.1,40.54,mustard
+Mansa,South-western,Kharif,69,29,7,36.09,49.73,8.15,142.81,bajra
+Amritsar,Central plain,Rabi,113,86,98,17.95,73.42,5.62,89.86,potato
+Rupnagar,Sub-mountainous,Kharif,25,46,27,26.4,61.71,7.02,451.32,mungbean
+Moga,Central plain,Kharif,27,40,27,35.45,64.83,6.53,406.41,mungbean
+Hoshiarpur,Sub-mountainous,Rabi,108,55,52,13.15,55.89,7.04,139.73,wheat
+Ferozepur,South-western,Rabi,20,53,19,20.32,41.19,7.7,37.97,chickpea
+Ferozepur,South-western,Kharif,87,46,23,30.33,71.45,6.83,411.07,maize
+Patiala,Central plain,Kharif,140,55,52,27.03,78.09,6.76,862.13,sugarcane
+Gurdaspur,Sub-mountainous,Rabi,113,49,50,15.24,67.48,7.63,68.59,wheat
+Jalandhar,Central plain,Rabi,60,27,35,15.0,58.27,8.19,53.87,barley
+Mansa,South-western,Kharif,109,48,14,33.46,57.13,8.1,160.91,cotton
+SAS Nagar,Sub-mountainous,Rabi,121,52,49,16.99,55.66,7.18,106.03,wheat
+Fatehgarh Sahib,Central plain,Rabi,68,36,34,16.61,46.2,7.66,65.04,barley
+Ludhiana,Central plain,Kharif,47,25,17,33.48,48.09,7.19,278.71,bajra
+Barnala,Central plain,Rabi,120,88,86,15.44,74.68,6.57,73.79,potato
+Faridkot,South-western,Rabi,19,64,6,25.04,51.35,7.26,67.48,chickpea
+Ferozepur,South-western,Rabi,128,68,101,20.37,72.57,6.63,77.35,potato
+Hoshiarpur,Sub-mountainous,Kharif,22,55,39,25.45,67.8,6.32,597.48,groundnut
+Pathankot,Sub-mountainous,Kharif,20,52,40,34.14,63.88,6.34,588.7,groundnut
+Malerkotla,Central plain,Kharif,120,64,48,29.53,74.85,7.13,1018.15,sugarcane
+Patiala,Central plain,Kharif,99,41,44,32.39,83.01,6.26,806.76,rice
+Amritsar,Central plain,Kharif,101,55,33,29.9,61.74,5.75,464.39,maize
+Hoshiarpur,Sub-mountainous,Rabi,135,85,130,16.15,76.88,6.37,103.63,potato
+Jalandhar,Central plain,Kharif,26,47,28,33.98,67.94,7.13,411.99,mungbean
+Sri Muktsar Sahib,South-western,Rabi,66,33,21,18.73,50.23,8.22,68.18,barley
+Fazilka,South-western,Kharif,55,29,13,32.18,53.37,8.56,122.71,bajra
+Sri Muktsar Sahib,South-western,Kharif,55,35,12,31.79,45.02,7.83,141.0,bajra
+Pathankot,Sub-mountainous,Kharif,18,50,39,28.12,59.73,6.86,675.59,groundnut
+Moga,Central plain,Rabi,119,70,80,18.63,70.17,6.0,72.18,potato
+Ferozepur,South-western,Rabi,64,30,17,20.65,46.45,7.77,60.38,barley
+Mansa,South-western,Kharif,106,46,18,31.12,66.1,7.64,191.42,cotton
+Mansa,South-western,Kharif,23,36,8,28.66,69.53,7.92,167.65,mungbean
+Ferozepur,South-western,Kharif,117,51,6,35.24,55.2,8.01,238.63,cotton
+SAS Nagar,Sub-mountainous,Rabi,133,56,53,16.02,54.53,6.6,109.75,wheat
+Barnala,Central plain,Kharif,110,44,46,27.5,84.02,7.2,712.65,rice
+Mansa,South-western,Rabi,115,46,28,14.81,58.16,7.44,70.99,wheat
+Sri Muktsar Sahib,South-western,Kharif,42,26,18,29.58,48.13,7.78,142.25,bajra
+Fazilka,South-western,Kharif,59,29,17,31.56,44.12,8.53,141.23,bajra
+Sri Muktsar Sahib,South-western,Rabi,84,32,15,19.39,60.54,8.26,54.78,mustard
+SBS Nagar,Sub-mountainous,Kharif,111,43,41,27.92,71.13,6.2,919.62,maize
+Barnala,Central plain,Kharif,102,51,42,26.97,60.5,6.26,383.98,maize
+Sangrur,Central plain,Kharif,124,55,45,29.08,79.74,7.05,850.87,sugarcane
+Faridkot,South-western,Kharif,16,50,23,32.95,59.17,6.96,322.29,groundnut
+Mansa,South-western,Kharif,107,47,16,34.26,58.63,7.68,133.15,cotton
+Sri Muktsar Sahib,South-western,Kharif,120,42,7,30.61,63.15,7.91,181.48,cotton
+Ludhiana,Central plain,Kharif,114,43,38,32.92,76.8,7.13,563.63,rice
+Fazilka,South-western,Kharif,23,42,21,29.42,60.08,6.53,200.42,groundnut
+Patiala,Central plain,Kharif,130,45,40,29.39,82.75,7.42,794.76,rice
+Ferozepur,South-western,Rabi,76,31,20,14.23,52.19,7.77,63.75,barley
+Pathankot,Sub-mountainous,Kharif,106,49,50,25.76,62.27,6.33,659.89,maize
+Ferozepur,South-western,Kharif,23,44,25,29.33,59.98,6.39,258.73,groundnut
+Rupnagar,Sub-mountainous,Rabi,80,40,31,11.82,49.67,7.15,55.72,mustard
+Gurdaspur,Sub-mountainous,Kharif,18,56,46,28.33,69.23,7.1,442.52,groundnut
+Barnala,Central plain,Rabi,136,76,106,17.95,70.83,6.34,70.62,potato
+Bathinda,South-western,Rabi,127,62,26,16.22,64.41,7.14,80.03,wheat
+Sangrur,Central plain,Kharif,115,44,43,33.11,80.58,6.63,785.08,rice
+Sangrur,Central plain,Kharif,112,61,49,29.01,81.81,6.94,887.0,sugarcane
+Rupnagar,Sub-mountainous,Kharif,93,49,55,28.6,82.11,7.21,734.01,rice
+Rupnagar,Sub-mountainous,Kharif,100,50,47,27.56,67.58,6.11,835.78,maize
+SBS Nagar,Sub-mountainous,Kharif,111,52,46,30.28,79.26,6.75,887.79,maize
+Gurdaspur,Sub-mountainous,Rabi,62,25,37,11.44,55.0,7.64,93.17,barley
+Kapurthala,Central plain,Kharif,95,49,42,28.88,76.16,6.42,529.48,rice
+Amritsar,Central plain,Kharif,28,46,30,30.79,63.6,7.21,395.7,mungbean
+Bathinda,South-western,Kharif,20,35,15,35.87,65.96,7.13,262.18,mungbean
+Mansa,South-western,Kharif,121,48,15,32.82,63.43,8.37,181.39,cotton
+Sri Muktsar Sahib,South-western,Kharif,46,27,13,38.88,44.47,7.69,155.09,bajra
+Sangrur,Central plain,Rabi,111,54,48,20.61,61.58,7.41,77.96,wheat
+Faridkot,South-western,Rabi,144,74,72,19.72,70.0,6.23,87.39,potato
+Sri Muktsar Sahib,South-western,Rabi,14,61,14,22.78,50.51,7.39,68.73,chickpea
+Sri Muktsar Sahib,South-western,Kharif,117,54,21,36.78,58.22,7.99,206.01,cotton
+Ferozepur,South-western,Rabi,67,37,15,20.15,54.7,8.03,64.24,barley
+SBS Nagar,Sub-mountainous,Rabi,110,52,46,15.22,57.86,7.51,107.26,wheat
+Moga,Central plain,Kharif,98,42,43,30.01,78.73,7.34,593.28,rice
+Faridkot,South-western,Rabi,21,50,6,16.82,49.81,7.72,37.44,chickpea
+Sri Muktsar Sahib,South-western,Rabi,80,29,20,14.58,45.43,8.19,50.28,barley
+Amritsar,Central plain,Kharif,118,47,37,27.29,84.28,6.53,761.6,rice
+Ferozepur,South-western,Rabi,64,35,14,22.54,56.7,8.42,48.71,barley
+Sangrur,Central plain,Rabi,34,48,28,19.89,46.24,7.66,65.39,chickpea
+Ferozepur,South-western,Kharif,56,28,15,32.75,48.25,8.49,95.49,bajra
+Bathinda,South-western,Rabi,52,32,12,21.33,60.97,8.86,58.87,barley
+Pathankot,Sub-mountainous,Kharif,127,60,55,30.13,79.84,6.59,1316.85,sugarcane
+Sri Muktsar Sahib,South-western,Rabi,66,24,12,19.02,55.36,8.82,53.27,barley
+Jalandhar,Central plain,Rabi,114,55,39,18.12,64.38,7.48,128.5,wheat
+Faridkot,South-western,Rabi,26,55,18,16.63,49.61,7.91,50.94,chickpea
+Malerkotla,Central plain,Rabi,124,55,35,14.96,52.1,7.5,69.85,wheat
+Hoshiarpur,Sub-mountainous,Kharif,26,51,41,29.7,66.63,7.01,437.51,groundnut
+Faridkot,South-western,Kharif,48,20,9,35.22,51.36,7.33,206.2,bajra
+Kapurthala,Central plain,Rabi,136,85,109,19.02,69.33,6.17,71.13,potato
+SAS Nagar,Sub-mountainous,Kharif,102,53,51,27.32,77.07,6.21,1173.27,rice
+Bathinda,South-western,Rabi,144,71,97,23.06,63.84,6.38,83.56,potato
+Bathinda,South-western,Kharif,61,22,16,36.91,59.52,7.69,124.83,bajra
+Moga,Central plain,Rabi,129,84,115,16.83,64.92,6.1,108.68,potato
+Pathankot,Sub-mountainous,Kharif,110,57,44,26.68,64.88,6.69,727.93,maize
+Rupnagar,Sub-mountainous,Kharif,108,55,58,27.33,75.04,6.55,993.08,sugarcane
+Rupnagar,Sub-mountainous,Kharif,134,63,53,27.37,79.56,7.3,1028.44,sugarcane
+Pathankot,Sub-mountainous,Rabi,70,30,32,12.71,50.24,7.76,111.06,barley
+Amritsar,Central plain,Rabi,59,29,25,19.53,58.5,7.99,60.61,barley
+Hoshiarpur,Sub-mountainous,Kharif,121,55,62,29.46,80.46,7.23,1506.88,sugarcane
+Mansa,South-western,Rabi,58,36,17,19.0,50.16,7.64,57.84,barley
+Faridkot,South-western,Kharif,49,30,18,33.19,49.78,8.62,138.11,bajra
+Hoshiarpur,Sub-mountainous,Rabi,30,57,34,17.0,39.82,7.13,55.77,chickpea
+Bathinda,South-western,Rabi,86,40,10,25.33,55.2,8.13,71.03,mustard
+Malerkotla,Central plain,Kharif,116,45,46,31.81,76.92,7.18,529.81,rice
+Ferozepur,South-western,Rabi,56,28,19,22.23,46.05,8.23,88.26,barley
+Rupnagar,Sub-mountainous,Kharif,22,56,39,26.84,59.44,6.17,556.54,groundnut
+Barnala,Central plain,Rabi,62,31,19,20.19,45.32,7.77,51.91,barley
+SAS Nagar,Sub-mountainous,Rabi,132,81,111,18.17,70.55,5.84,104.07,potato
+SBS Nagar,Sub-mountainous,Rabi,108,51,46,16.06,56.14,6.75,83.83,wheat
+Sri Muktsar Sahib,South-western,Rabi,70,30,21,22.29,44.77,7.48,56.16,barley
+Tarn Taran,Central plain,Kharif,117,43,38,26.86,88.85,6.81,745.03,rice
+Bathinda,South-western,Kharif,45,31,8,35.35,48.49,8.08,182.83,bajra
+Fazilka,South-western,Kharif,50,29,11,38.15,56.89,8.17,84.57,bajra
+SBS Nagar,Sub-mountainous,Kharif,110,50,46,25.31,70.58,5.89,853.48,maize
+SAS Nagar,Sub-mountainous,Rabi,76,40,26,16.21,42.69,7.83,128.33,mustard
+Faridkot,South-western,Rabi,61,36,16,23.19,46.44,7.93,61.07,barley
+Jalandhar,Central plain,Rabi,117,50,45,18.38,61.42,8.01,114.08,wheat
+Moga,Central plain,Kharif,105,56,39,27.94,71.03,6.91,630.48,maize
+Sri Muktsar Sahib,South-western,Rabi,62,33,16,19.9,42.13,7.52,52.92,mustard
+Sangrur,Central plain,Kharif,60,24,17,37.57,42.17,7.0,208.9,bajra
+Mansa,South-western,Rabi,142,71,89,21.34,63.32,7.23,64.63,potato
+Tarn Taran,Central plain,Kharif,129,43,48,30.75,76.63,6.52,879.48,rice
+Bathinda,South-western,Kharif,115,42,6,35.41,45.91,8.27,161.97,cotton
+Mansa,South-western,Kharif,62,32,7,31.97,53.68,8.48,178.26,bajra
+Barnala,Central plain,Kharif,128,55,41,29.92,77.13,7.45,936.1,sugarcane
+Sri Muktsar Sahib,South-western,Kharif,23,48,15,37.12,65.86,7.13,160.47,mungbean
+Fazilka,South-western,Kharif,34,41,12,31.71,66.04,7.52,167.82,mungbean
+Pathankot,Sub-mountainous,Rabi,25,72,30,16.49,35.39,6.89,107.78,chickpea
+Kapurthala,Central plain,Kharif,108,52,36,27.59,78.48,6.37,652.8,rice
+Sri Muktsar Sahib,South-western,Rabi,128,56,28,18.44,62.33,7.51,99.45,wheat
+Fatehgarh Sahib,Central plain,Kharif,128,64,52,32.49,66.94,7.14,777.08,sugarcane
+Fazilka,South-western,Rabi,20,61,11,21.09,44.49,7.02,67.29,chickpea
+Ferozepur,South-western,Kharif,106,46,32,35.72,78.09,7.47,328.22,rice
+Rupnagar,Sub-mountainous,Kharif,93,36,53,30.29,82.68,6.14,1119.21,rice
+Tarn Taran,Central plain,Rabi,119,49,45,16.99,62.97,7.26,90.93,wheat
+Fazilka,South-western,Kharif,119,48,13,34.83,56.78,7.86,186.95,cotton
+Kapurthala,Central plain,Kharif,115,50,45,30.99,82.74,6.89,680.85,rice
+Rupnagar,Sub-mountainous,Kharif,97,53,55,27.96,74.45,6.64,817.8,maize
+Hoshiarpur,Sub-mountainous,Rabi,20,68,32,20.79,40.98,7.77,113.73,chickpea
+SAS Nagar,Sub-mountainous,Kharif,86,49,46,26.67,74.99,5.73,710.55,maize
+Fatehgarh Sahib,Central plain,Kharif,47,31,24,30.74,43.59,7.21,263.1,bajra
+Sri Muktsar Sahib,South-western,Kharif,89,55,39,29.83,69.94,6.92,320.47,maize
+Bathinda,South-western,Rabi,77,32,21,16.46,42.12,7.82,70.28,barley
+Faridkot,South-western,Rabi,71,36,8,21.32,49.84,8.39,61.54,mustard
+Fatehgarh Sahib,Central plain,Rabi,69,40,30,16.31,50.34,7.69,84.27,barley
+Tarn Taran,Central plain,Kharif,106,51,51,26.54,70.26,6.67,474.8,maize
+Mansa,South-western,Kharif,70,32,8,38.51,43.94,7.58,130.12,bajra
+Faridkot,South-western,Rabi,72,31,11,20.86,58.41,7.37,54.93,mustard
+Mansa,South-western,Kharif,18,45,29,35.49,67.73,6.47,303.87,groundnut
+Jalandhar,Central plain,Kharif,105,53,39,26.52,67.62,6.29,543.82,maize
+Ferozepur,South-western,Kharif,128,47,13,34.3,53.93,7.57,186.64,cotton
+Malerkotla,Central plain,Rabi,63,36,27,15.42,45.28,7.54,60.72,barley
+Amritsar,Central plain,Rabi,56,33,26,16.59,44.54,8.11,62.4,barley
+Pathankot,Sub-mountainous,Rabi,128,50,45,15.99,67.47,7.12,159.61,wheat
+Ludhiana,Central plain,Rabi,74,38,30,17.64,51.87,7.79,85.43,barley
+Sri Muktsar Sahib,South-western,Rabi,63,31,19,16.88,47.84,8.13,60.33,barley
+Kapurthala,Central plain,Kharif,128,61,47,28.7,75.8,7.0,1110.42,sugarcane
+Malerkotla,Central plain,Kharif,138,53,47,26.11,77.03,7.34,817.38,sugarcane
+Fazilka,South-western,Kharif,46,26,5,33.67,49.58,8.32,189.6,bajra
+Faridkot,South-western,Rabi,74,41,20,21.23,47.66,8.61,67.04,mustard
+Kapurthala,Central plain,Rabi,71,44,19,12.97,45.07,7.16,67.53,mustard
+Fazilka,South-western,Rabi,103,56,28,20.88,59.21,8.24,61.58,wheat
+Barnala,Central plain,Kharif,27,46,20,29.96,57.85,7.15,287.28,mungbean
+Fatehgarh Sahib,Central plain,Kharif,42,28,23,31.93,40.16,7.72,300.0,bajra
+Faridkot,South-western,Rabi,104,61,38,15.28,59.83,6.93,97.31,wheat
+Hoshiarpur,Sub-mountainous,Kharif,27,50,31,29.94,71.26,6.93,483.06,mungbean
+Malerkotla,Central plain,Kharif,144,58,50,28.25,66.66,7.57,822.37,sugarcane
+Gurdaspur,Sub-mountainous,Rabi,119,63,54,13.85,60.01,6.69,160.3,wheat
+Ferozepur,South-western,Kharif,71,31,8,35.78,51.49,7.92,149.74,bajra
+SAS Nagar,Sub-mountainous,Rabi,126,67,91,16.89,71.31,5.94,61.22,potato
+Mansa,South-western,Rabi,30,57,13,18.95,50.54,7.76,57.27,chickpea
+SBS Nagar,Sub-mountainous,Kharif,24,46,35,26.59,66.12,6.57,513.64,groundnut
+Mansa,South-western,Rabi,69,29,16,19.83,54.81,8.24,57.18,barley
+Malerkotla,Central plain,Kharif,133,57,53,28.94,75.87,6.79,839.92,sugarcane
+Amritsar,Central plain,Rabi,118,53,46,15.23,55.4,7.2,100.6,wheat
+Jalandhar,Central plain,Kharif,15,36,23,32.14,61.12,6.7,345.4,mungbean
+Fatehgarh Sahib,Central plain,Kharif,91,43,46,30.61,86.28,7.29,560.76,rice
+SBS Nagar,Sub-mountainous,Kharif,87,52,48,30.05,67.5,6.2,714.81,maize
+Fazilka,South-western,Rabi,15,59,16,23.85,43.78,7.47,58.4,chickpea
+Jalandhar,Central plain,Kharif,34,44,20,32.01,64.88,7.05,431.57,mungbean
+Fazilka,South-western,Kharif,105,55,31,32.61,63.61,6.5,349.56,maize
+Sangrur,Central plain,Rabi,78,33,28,19.71,49.72,7.48,38.79,barley
+Sri Muktsar Sahib,South-western,Rabi,27,74,14,20.69,46.75,7.99,50.17,chickpea
+Sangrur,Central plain,Rabi,53,28,26,20.97,52.89,7.65,97.76,barley
+Gurdaspur,Sub-mountainous,Kharif,105,46,47,32.64,85.0,6.35,886.75,rice
+Patiala,Central plain,Kharif,132,65,43,26.17,71.11,6.73,811.11,sugarcane
+Tarn Taran,Central plain,Kharif,117,41,42,29.16,81.24,6.98,779.66,rice
+Fazilka,South-western,Kharif,29,41,12,31.16,71.03,7.92,247.37,mungbean
+SBS Nagar,Sub-mountainous,Kharif,96,52,52,25.6,67.82,6.63,856.69,maize
+Bathinda,South-western,Kharif,17,47,15,34.25,65.24,7.22,202.56,mungbean
+Sri Muktsar Sahib,South-western,Kharif,25,48,18,36.35,70.83,7.15,163.09,mungbean
+Ferozepur,South-western,Rabi,22,71,15,19.68,40.51,7.89,52.83,chickpea
+Fazilka,South-western,Kharif,89,54,34,27.48,80.57,6.36,333.35,maize
+Mansa,South-western,Kharif,53,24,14,31.12,44.63,8.12,149.82,bajra
+Fazilka,South-western,Rabi,21,65,10,18.82,45.1,7.62,55.68,chickpea
+SAS Nagar,Sub-mountainous,Kharif,110,57,45,26.82,70.83,6.68,790.2,maize
+Jalandhar,Central plain,Rabi,61,39,28,19.05,52.09,7.85,78.37,barley
+Rupnagar,Sub-mountainous,Kharif,119,40,53,27.42,74.53,6.78,611.92,maize
+Ferozepur,South-western,Rabi,25,73,16,24.22,45.24,7.29,38.2,chickpea
+Sri Muktsar Sahib,South-western,Kharif,28,52,11,32.86,72.16,6.97,178.77,mungbean
+Kapurthala,Central plain,Kharif,113,67,51,30.27,76.61,7.27,814.54,sugarcane
+Amritsar,Central plain,Kharif,134,62,54,28.98,77.72,6.38,1042.58,sugarcane
+Faridkot,South-western,Rabi,70,39,12,23.4,50.25,8.06,55.0,mustard
+Mansa,South-western,Kharif,22,40,20,32.3,65.67,6.68,305.27,groundnut
+Patiala,Central plain,Kharif,21,42,26,30.88,62.81,6.72,403.76,mungbean
+Rupnagar,Sub-mountainous,Kharif,131,62,54,27.75,70.84,6.87,1336.78,sugarcane
+Fazilka,South-western,Kharif,95,57,26,27.96,73.37,6.99,362.3,maize
+Mansa,South-western,Rabi,68,36,20,19.43,47.43,8.87,43.1,barley
+Fatehgarh Sahib,Central plain,Kharif,29,50,42,26.34,63.8,6.23,354.54,groundnut
+Sri Muktsar Sahib,South-western,Kharif,51,35,12,35.72,56.92,8.4,196.59,bajra
+Fazilka,South-western,Kharif,23,40,16,36.22,56.03,6.9,204.82,mungbean
+SAS Nagar,Sub-mountainous,Kharif,107,43,46,26.76,62.02,5.58,641.77,maize
+Bathinda,South-western,Kharif,18,48,24,36.0,59.83,6.46,307.25,groundnut
+Bathinda,South-western,Kharif,102,46,18,39.27,50.98,8.01,226.38,cotton
+Hoshiarpur,Sub-mountainous,Kharif,25,43,31,32.1,68.31,6.91,348.39,mungbean
+Mansa,South-western,Kharif,102,48,13,32.5,58.13,7.67,182.54,cotton
+Sri Muktsar Sahib,South-western,Kharif,122,43,9,38.04,58.5,8.13,162.37,cotton
+Moga,Central plain,Kharif,26,43,32,31.13,59.94,7.18,406.57,groundnut
+Faridkot,South-western,Kharif,117,48,10,32.38,43.72,8.14,185.45,cotton
+Hoshiarpur,Sub-mountainous,Kharif,108,46,50,25.08,71.28,6.51,682.94,maize
+Patiala,Central plain,Kharif,54,33,21,34.58,48.77,7.57,197.55,bajra
+Pathankot,Sub-mountainous,Rabi,75,36,33,19.86,53.47,6.85,91.39,mustard
+Patiala,Central plain,Rabi,65,36,27,18.38,48.42,8.58,67.28,barley
+SAS Nagar,Sub-mountainous,Kharif,119,41,46,26.72,83.47,6.83,1000.06,rice
+Sri Muktsar Sahib,South-western,Rabi,78,40,13,18.73,49.95,8.32,43.36,barley
+Gurdaspur,Sub-mountainous,Kharif,112,56,41,25.78,62.87,6.45,781.88,maize
+Mansa,South-western,Kharif,55,22,15,36.24,48.08,8.38,128.13,bajra
+Tarn Taran,Central plain,Rabi,143,88,78,19.51,59.88,6.3,79.93,potato
+SBS Nagar,Sub-mountainous,Kharif,128,56,48,28.24,82.18,6.74,1275.99,sugarcane
+Mansa,South-western,Kharif,124,36,17,33.09,55.42,7.37,244.57,cotton
+Fatehgarh Sahib,Central plain,Rabi,124,73,90,15.15,70.89,5.72,74.89,potato
+Faridkot,South-western,Kharif,116,40,16,37.72,47.14,7.57,196.67,cotton
+Amritsar,Central plain,Rabi,133,75,95,18.84,69.43,6.25,85.13,potato
+Faridkot,South-western,Kharif,15,42,29,34.38,60.42,7.42,273.22,groundnut
+Moga,Central plain,Rabi,116,58,42,19.73,65.48,7.67,98.08,wheat
+SAS Nagar,Sub-mountainous,Kharif,146,53,58,28.87,79.43,6.8,1256.24,sugarcane
+Amritsar,Central plain,Rabi,23,50,21,23.45,43.61,8.02,52.3,chickpea
+Sri Muktsar Sahib,South-western,Rabi,35,57,11,22.01,40.36,7.1,58.08,chickpea
+Faridkot,South-western,Rabi,24,70,11,20.1,38.75,7.08,43.9,chickpea
+Fazilka,South-western,Kharif,54,23,10,35.59,57.85,7.35,167.43,bajra
+Faridkot,South-western,Kharif,45,31,13,35.65,54.12,8.4,159.84,bajra
+Mansa,South-western,Rabi,68,35,22,19.78,46.9,8.29,55.2,barley
+Mansa,South-western,Kharif,20,42,16,34.78,72.25,7.84,217.88,mungbean
+Rupnagar,Sub-mountainous,Kharif,92,47,40,29.76,76.11,6.79,775.33,maize
+Jalandhar,Central plain,Kharif,59,32,20,32.32,51.05,8.03,224.73,bajra
+Jalandhar,Central plain,Rabi,123,52,33,15.16,60.64,6.85,99.81,wheat
+Faridkot,South-western,Rabi,106,58,30,20.63,62.56,7.64,83.6,wheat
+Patiala,Central plain,Rabi,136,45,46,17.47,59.72,7.85,92.73,wheat
+Kapurthala,Central plain,Kharif,45,30,26,35.36,50.46,6.94,275.24,bajra
+Pathankot,Sub-mountainous,Rabi,114,59,47,19.32,60.09,7.41,107.65,wheat
+Amritsar,Central plain,Kharif,109,38,41,29.65,81.59,6.89,642.63,rice
+Ludhiana,Central plain,Kharif,132,63,54,29.69,68.3,6.49,868.76,sugarcane
+Mansa,South-western,Kharif,53,28,5,34.5,55.05,7.55,146.25,bajra
+Pathankot,Sub-mountainous,Kharif,124,62,59,25.65,82.41,6.59,1328.34,sugarcane
+Patiala,Central plain,Rabi,123,72,93,20.85,67.75,6.7,70.68,potato
+Ferozepur,South-western,Rabi,123,54,31,18.94,67.66,7.18,94.65,wheat
+Pathankot,Sub-mountainous,Kharif,107,36,56,30.58,83.97,6.87,790.97,rice
+Moga,Central plain,Rabi,144,75,107,18.36,63.21,6.27,58.82,potato
+SAS Nagar,Sub-mountainous,Kharif,96,47,48,26.49,63.33,6.98,734.97,maize
+Patiala,Central plain,Rabi,116,78,103,17.21,67.61,6.38,42.56,potato
+Fatehgarh Sahib,Central plain,Kharif,99,57,38,25.12,78.79,6.92,462.83,maize
+Moga,Central plain,Rabi,134,69,94,16.83,70.39,6.57,89.07,potato
+Pathankot,Sub-mountainous,Kharif,18,56,50,32.04,58.1,6.46,585.63,groundnut
+Faridkot,South-western,Kharif,102,44,12,36.54,51.48,7.92,206.91,cotton
+Amritsar,Central plain,Kharif,109,50,44,29.05,82.28,6.34,544.43,rice
+Fatehgarh Sahib,Central plain,Rabi,24,71,19,20.43,43.65,7.86,58.93,chickpea
+Hoshiarpur,Sub-mountainous,Rabi,119,61,41,17.78,65.56,6.55,133.9,wheat
+Bathinda,South-western,Rabi,68,38,16,15.92,49.97,8.26,51.1,mustard
+Mansa,South-western,Rabi,63,32,19,19.36,48.85,7.54,80.3,barley
+Moga,Central plain,Rabi,127,77,95,19.85,63.14,6.21,108.55,potato
+Fatehgarh Sahib,Central plain,Rabi,134,75,112,16.63,68.27,6.39,50.07,potato
+SBS Nagar,Sub-mountainous,Kharif,112,50,52,27.33,74.65,6.07,788.69,rice
+Ferozepur,South-western,Kharif,60,23,14,32.01,53.23,8.2,144.36,bajra
+Hoshiarpur,Sub-mountainous,Kharif,125,48,47,26.41,90.69,6.52,1109.66,rice
+Faridkot,South-western,Rabi,82,40,18,18.53,43.69,7.93,36.47,mustard
+Rupnagar,Sub-mountainous,Rabi,79,37,35,16.99,56.93,7.17,83.95,barley
+Mansa,South-western,Rabi,77,40,5,19.71,39.35,7.61,41.81,mustard
+Sri Muktsar Sahib,South-western,Rabi,136,77,105,20.92,69.09,6.93,53.27,potato
+Hoshiarpur,Sub-mountainous,Kharif,136,64,59,27.47,82.94,6.9,1251.54,sugarcane
+Ludhiana,Central plain,Kharif,129,67,51,29.2,83.56,7.07,821.32,sugarcane
+Sri Muktsar Sahib,South-western,Rabi,113,62,22,19.67,64.99,6.87,76.08,wheat
+Sri Muktsar Sahib,South-western,Kharif,19,48,12,30.43,67.33,7.54,224.89,mungbean
+Bathinda,South-western,Kharif,129,41,14,38.77,57.9,8.15,161.43,cotton
+Sri Muktsar Sahib,South-western,Kharif,87,43,26,31.18,70.72,6.93,293.81,maize
+Faridkot,South-western,Rabi,29,59,13,19.87,36.44,7.56,50.82,chickpea
+Bathinda,South-western,Kharif,122,46,9,39.87,61.16,7.94,164.61,cotton
+Jalandhar,Central plain,Rabi,69,33,22,15.83,54.25,8.3,46.82,barley
+Faridkot,South-western,Kharif,21,48,30,31.83,61.84,7.45,213.14,groundnut
+Faridkot,South-western,Rabi,77,33,12,17.78,41.17,7.43,74.05,mustard
+Fazilka,South-western,Rabi,128,57,32,22.61,59.07,7.54,90.93,wheat
+Ferozepur,South-western,Kharif,50,31,8,38.85,42.65,7.83,158.64,bajra
+Barnala,Central plain,Kharif,111,36,19,31.58,47.86,8.07,274.24,cotton
+Pathankot,Sub-mountainous,Kharif,96,55,50,28.37,72.8,6.11,772.13,maize
+Barnala,Central plain,Kharif,103,37,23,28.2,54.73,7.54,314.58,cotton
+Ferozepur,South-western,Rabi,29,65,7,17.29,50.05,7.71,61.48,chickpea
+Rupnagar,Sub-mountainous,Rabi,26,67,37,18.63,48.52,7.1,48.12,chickpea
+Tarn Taran,Central plain,Kharif,29,51,36,27.27,60.63,7.36,385.33,groundnut
+Kapurthala,Central plain,Kharif,120,45,27,32.63,47.27,7.84,198.87,cotton
+Sri Muktsar Sahib,South-western,Kharif,110,52,28,33.38,84.58,6.69,437.13,rice
+Rupnagar,Sub-mountainous,Kharif,102,41,55,25.51,78.67,6.38,814.45,maize
+Amritsar,Central plain,Kharif,52,27,18,29.82,56.95,7.61,304.13,bajra
+Mansa,South-western,Rabi,18,71,10,21.81,45.57,7.04,48.61,chickpea
+Ferozepur,South-western,Kharif,20,50,17,32.4,60.31,7.01,310.86,groundnut
+Mansa,South-western,Kharif,25,42,17,33.78,66.05,7.99,211.9,mungbean
+Barnala,Central plain,Kharif,20,52,44,30.46,62.22,6.65,458.36,groundnut
+Sri Muktsar Sahib,South-western,Kharif,27,50,18,29.72,56.96,7.17,322.39,groundnut
+Kapurthala,Central plain,Kharif,127,47,42,30.32,83.25,6.93,823.43,rice
+SBS Nagar,Sub-mountainous,Rabi,131,79,117,13.94,73.18,6.22,141.37,potato
+Hoshiarpur,Sub-mountainous,Kharif,98,41,52,29.13,76.69,6.94,944.94,rice
+Bathinda,South-western,Rabi,72,40,12,18.08,57.98,8.62,66.94,mustard
+Gurdaspur,Sub-mountainous,Kharif,116,53,42,28.34,68.99,6.57,868.33,maize
+Sri Muktsar Sahib,South-western,Kharif,24,45,28,32.34,62.09,6.75,275.03,groundnut
+Fatehgarh Sahib,Central plain,Kharif,106,52,43,27.02,63.54,5.75,511.34,maize
+Bathinda,South-western,Kharif,29,49,9,34.26,64.88,7.18,197.69,mungbean
+Ferozepur,South-western,Kharif,24,50,27,31.24,56.17,7.29,308.39,groundnut
+SAS Nagar,Sub-mountainous,Rabi,115,72,112,16.44,76.61,6.29,116.51,potato
+Fazilka,South-western,Kharif,133,59,46,32.13,82.8,7.39,528.43,sugarcane
+SBS Nagar,Sub-mountainous,Kharif,85,51,48,26.23,59.52,6.16,618.84,maize
+SAS Nagar,Sub-mountainous,Kharif,148,57,53,28.1,70.34,6.36,1186.33,sugarcane
+Amritsar,Central plain,Kharif,122,43,38,29.32,87.27,7.01,829.83,rice
+Sangrur,Central plain,Rabi,107,50,39,16.97,62.14,7.16,121.63,wheat
+Bathinda,South-western,Kharif,21,51,21,36.02,70.48,7.7,181.16,groundnut
+Fatehgarh Sahib,Central plain,Rabi,23,52,24,19.65,41.94,6.81,54.72,chickpea
+Mansa,South-western,Kharif,124,51,12,33.17,51.48,7.42,159.59,cotton
+Ferozepur,South-western,Kharif,24,48,27,34.14,64.61,7.1,209.87,groundnut
+Mansa,South-western,Kharif,22,54,33,28.01,65.13,6.76,263.33,groundnut
+Pathankot,Sub-mountainous,Rabi,128,51,52,16.82,59.57,7.1,161.05,wheat
+Rupnagar,Sub-mountainous,Rabi,70,31,39,15.44,50.35,7.89,111.87,barley
+Faridkot,South-western,Rabi,16,53,11,20.6,43.9,7.39,52.16,chickpea
+Faridkot,South-western,Kharif,26,51,30,33.39,65.63,7.11,248.69,groundnut
+Fazilka,South-western,Kharif,28,54,22,33.21,60.33,6.76,275.03,groundnut
+Fazilka,South-western,Kharif,116,47,12,31.69,60.45,8.4,118.01,cotton
+Sangrur,Central plain,Rabi,68,38,26,20.29,45.51,7.2,101.66,mustard
+Patiala,Central plain,Kharif,24,55,40,30.19,50.23,5.97,315.81,groundnut
+Faridkot,South-western,Rabi,75,39,10,16.12,46.94,8.7,39.63,mustard
+Sangrur,Central plain,Kharif,114,47,47,30.66,78.45,6.18,685.7,rice
+Fatehgarh Sahib,Central plain,Rabi,67,43,22,17.14,44.27,7.91,86.82,mustard
+Mansa,South-western,Kharif,27,44,9,29.68,60.26,7.38,179.18,mungbean
+Sangrur,Central plain,Kharif,145,60,45,30.35,75.13,7.09,908.13,sugarcane
+Fazilka,South-western,Rabi,75,37,18,20.65,41.29,7.61,64.0,mustard
+Sri Muktsar Sahib,South-western,Kharif,52,30,9,33.81,48.99,7.98,165.2,bajra
+Ludhiana,Central plain,Kharif,122,47,43,27.87,78.91,6.94,732.08,rice
+Moga,Central plain,Rabi,130,48,35,15.71,63.5,7.31,92.03,wheat
+Ludhiana,Central plain,Kharif,148,59,44,28.01,77.71,7.14,813.76,sugarcane
+Pathankot,Sub-mountainous,Rabi,120,88,111,17.1,72.52,6.51,123.66,potato
+Rupnagar,Sub-mountainous,Kharif,20,52,28,29.99,58.21,6.8,432.65,mungbean
+Bathinda,South-western,Kharif,105,52,37,32.47,83.42,6.76,444.49,rice
+Amritsar,Central plain,Rabi,63,36,19,15.91,51.49,8.15,77.7,mustard
+Sri Muktsar Sahib,South-western,Kharif,50,27,10,37.82,51.96,7.58,113.85,bajra
+Mansa,South-western,Kharif,21,49,32,35.2,67.21,7.09,217.99,groundnut
+Mansa,South-western,Rabi,76,32,18,22.13,50.22,7.83,57.3,barley
+SBS Nagar,Sub-mountainous,Rabi,54,30,35,16.81,50.44,7.18,101.39,barley
+Fazilka,South-western,Rabi,64,37,15,20.96,45.13,7.35,59.26,mustard
+Faridkot,South-western,Rabi,69,45,12,22.04,43.67,7.27,63.39,mustard
+Pathankot,Sub-mountainous,Rabi,64,31,34,12.36,57.02,7.45,90.09,barley
+Pathankot,Sub-mountainous,Rabi,122,55,47,13.14,51.85,7.64,121.95,wheat
+Hoshiarpur,Sub-mountainous,Kharif,97,45,47,28.41,86.53,6.4,963.77,rice
+Mansa,South-western,Kharif,19,51,18,30.47,59.67,6.86,289.77,groundnut
+Barnala,Central plain,Kharif,23,48,42,32.98,64.44,6.69,445.18,groundnut
+Hoshiarpur,Sub-mountainous,Rabi,72,36,24,23.14,51.92,7.38,119.85,mustard
+Ferozepur,South-western,Kharif,127,43,15,33.51,50.69,8.64,173.97,cotton
+Fazilka,South-western,Kharif,131,38,16,33.48,57.78,8.04,155.22,cotton
+Sri Muktsar Sahib,South-western,Rabi,60,35,21,16.41,49.81,8.28,57.69,barley
+Fazilka,South-western,Kharif,26,45,10,31.92,69.12,7.04,208.19,mungbean
+Amritsar,Central plain,Rabi,123,76,109,18.28,74.91,5.72,58.14,potato
+Ludhiana,Central plain,Kharif,129,39,41,30.31,80.69,6.72,635.54,rice
+Barnala,Central plain,Kharif,91,53,43,33.56,79.4,6.61,536.3,rice
+Fazilka,South-western,Rabi,69,36,10,23.0,44.54,7.74,91.04,mustard
+Malerkotla,Central plain,Rabi,117,63,46,21.82,56.29,7.14,130.02,wheat
+Ferozepur,South-western,Kharif,110,45,12,35.02,63.81,7.65,164.54,cotton
+Jalandhar,Central plain,Kharif,108,51,42,31.98,81.54,6.99,649.75,rice
+Kapurthala,Central plain,Rabi,22,65,20,23.55,47.67,7.51,57.73,chickpea
+Faridkot,South-western,Kharif,110,54,6,37.03,57.92,8.09,156.25,cotton
+Faridkot,South-western,Kharif,122,40,16,36.82,49.1,7.89,174.72,cotton
+Amritsar,Central plain,Rabi,26,68,25,20.38,38.97,7.35,56.33,chickpea
+Mansa,South-western,Kharif,54,28,14,36.54,52.75,7.72,83.45,bajra
+Pathankot,Sub-mountainous,Kharif,132,54,47,27.91,77.52,6.53,1127.01,sugarcane
+Fazilka,South-western,Rabi,120,57,28,20.13,60.67,7.16,91.84,wheat
+Fazilka,South-western,Kharif,36,44,10,34.83,58.15,7.74,169.34,mungbean
+Mansa,South-western,Rabi,80,40,13,17.1,47.86,8.13,48.63,mustard
+SBS Nagar,Sub-mountainous,Kharif,137,56,54,25.53,71.12,7.06,1337.21,sugarcane
+Pathankot,Sub-mountainous,Kharif,93,42,49,26.24,72.28,6.72,669.51,maize
+Ferozepur,South-western,Kharif,119,48,15,35.17,61.98,8.52,219.73,cotton
+Mansa,South-western,Rabi,61,38,26,19.48,50.13,8.33,66.0,barley
+Sri Muktsar Sahib,South-western,Rabi,27,59,9,22.96,40.15,7.9,59.15,chickpea
+Patiala,Central plain,Kharif,133,42,50,33.25,76.99,6.88,664.58,rice
+Ludhiana,Central plain,Kharif,111,44,29,31.42,53.54,8.08,344.09,cotton
+Malerkotla,Central plain,Kharif,24,41,26,31.01,63.86,7.12,404.8,mungbean
+Fazilka,South-western,Rabi,26,62,13,22.85,45.82,7.72,57.94,chickpea
+Rupnagar,Sub-mountainous,Kharif,131,53,61,27.14,83.48,6.72,1307.43,sugarcane
+Rupnagar,Sub-mountainous,Rabi,147,77,117,14.94,66.32,5.72,136.71,potato
+Ferozepur,South-western,Rabi,106,51,33,17.5,61.02,7.48,85.36,wheat
+Patiala,Central plain,Kharif,18,40,23,35.57,70.02,7.39,403.61,mungbean
+Sri Muktsar Sahib,South-western,Kharif,53,31,15,36.48,39.48,7.88,126.18,bajra
+Gurdaspur,Sub-mountainous,Kharif,137,59,52,27.15,70.01,6.08,1124.68,sugarcane
+Mansa,South-western,Rabi,63,31,25,21.16,38.67,7.62,67.41,barley
+Bathinda,South-western,Kharif,117,52,14,32.97,54.86,7.9,231.77,cotton
+Kapurthala,Central plain,Kharif,15,39,15,35.59,70.63,6.87,369.4,mungbean
+Mansa,South-western,Rabi,71,38,19,15.78,50.38,7.82,80.97,mustard
+Fazilka,South-western,Rabi,68,39,19,19.89,57.28,8.27,59.73,barley
+Sangrur,Central plain,Rabi,77,35,24,20.56,49.71,7.28,57.68,mustard
+Fatehgarh Sahib,Central plain,Kharif,111,48,42,31.6,82.62,6.27,700.92,rice
+Moga,Central plain,Kharif,144,60,46,25.39,72.42,6.82,755.68,sugarcane
+SAS Nagar,Sub-mountainous,Kharif,107,45,54,29.12,74.94,6.31,600.71,maize
+Mansa,South-western,Kharif,134,37,11,34.15,52.69,7.73,176.92,cotton
+Ludhiana,Central plain,Rabi,75,38,26,14.91,42.1,7.53,104.32,mustard
+Fazilka,South-western,Rabi,72,38,13,19.88,51.14,7.7,30.95,barley
+Gurdaspur,Sub-mountainous,Rabi,139,55,55,16.08,62.15,6.52,118.67,wheat
+Faridkot,South-western,Kharif,41,30,18,31.18,48.49,8.25,114.79,bajra
+Hoshiarpur,Sub-mountainous,Rabi,110,56,50,15.45,53.13,6.9,111.73,wheat
+Rupnagar,Sub-mountainous,Kharif,96,54,42,30.57,73.09,6.3,930.43,maize
+Ferozepur,South-western,Rabi,60,39,19,20.9,41.47,7.86,71.92,barley
+Ferozepur,South-western,Kharif,56,34,10,31.35,60.77,7.64,141.18,bajra
+Ferozepur,South-western,Kharif,22,55,24,28.7,53.92,6.91,328.26,groundnut
+Ludhiana,Central plain,Kharif,118,62,43,29.19,81.64,6.73,861.33,sugarcane
+Bathinda,South-western,Rabi,89,42,7,23.15,49.87,8.71,67.69,mustard
+Mansa,South-western,Rabi,33,56,5,23.88,41.4,7.75,71.15,chickpea
+Sri Muktsar Sahib,South-western,Kharif,25,50,30,31.05,53.62,7.21,294.85,groundnut
+Faridkot,South-western,Kharif,118,49,30,29.35,82.48,6.94,349.2,rice
+Tarn Taran,Central plain,Kharif,55,29,19,32.5,56.36,7.88,243.95,bajra
+Tarn Taran,Central plain,Kharif,123,58,51,29.89,82.53,6.81,921.1,sugarcane
+SAS Nagar,Sub-mountainous,Rabi,124,81,97,14.62,73.73,6.2,78.8,potato
+Bathinda,South-western,Kharif,20,42,15,32.82,66.67,7.17,231.42,mungbean
+Sri Muktsar Sahib,South-western,Kharif,130,53,38,25.69,71.29,7.76,656.14,sugarcane
+Patiala,Central plain,Rabi,78,40,18,21.34,44.12,7.84,106.52,mustard
+Patiala,Central plain,Kharif,33,53,20,34.31,61.28,6.76,395.38,mungbean
+Ferozepur,South-western,Kharif,67,29,10,35.68,42.91,7.43,142.81,bajra
+Fatehgarh Sahib,Central plain,Kharif,101,47,43,29.28,88.75,6.79,783.14,rice
+Hoshiarpur,Sub-mountainous,Kharif,18,55,36,30.68,61.35,6.94,697.07,groundnut
+Faridkot,South-western,Rabi,77,35,10,21.82,51.32,8.43,74.65,mustard
+Ludhiana,Central plain,Rabi,142,74,124,15.56,73.87,6.54,101.66,potato
+Patiala,Central plain,Rabi,119,46,37,15.51,65.64,6.69,87.9,wheat
+Fazilka,South-western,Kharif,121,38,12,37.67,56.97,8.13,149.07,cotton
+Pathankot,Sub-mountainous,Rabi,29,69,27,15.97,43.94,6.65,74.17,chickpea
+Patiala,Central plain,Kharif,114,52,30,28.16,68.88,5.81,595.83,maize
+Mansa,South-western,Rabi,64,40,9,25.61,46.29,7.51,63.17,mustard
+Fatehgarh Sahib,Central plain,Rabi,60,30,34,18.04,48.5,7.72,71.11,barley
+Mansa,South-western,Kharif,92,53,20,29.83,68.37,6.86,349.83,maize
+Faridkot,South-western,Rabi,60,38,11,19.69,47.9,8.44,42.98,mustard
+Barnala,Central plain,Kharif,140,67,53,29.37,78.6,6.94,904.53,sugarcane
+Bathinda,South-western,Kharif,23,52,24,31.22,55.13,7.23,232.27,groundnut
+Bathinda,South-western,Kharif,21,46,12,38.09,69.13,7.65,233.18,mungbean
+Malerkotla,Central plain,Kharif,124,65,55,28.62,65.7,6.51,925.74,sugarcane
+Bathinda,South-western,Kharif,111,44,32,32.5,89.75,6.74,301.95,rice
+Pathankot,Sub-mountainous,Rabi,126,51,46,18.72,52.82,6.64,115.46,wheat
+Faridkot,South-western,Kharif,45,27,11,37.39,48.61,7.99,93.09,bajra
+Sri Muktsar Sahib,South-western,Kharif,58,33,16,36.24,42.69,7.16,195.66,bajra
+Kapurthala,Central plain,Rabi,66,27,25,20.75,54.57,7.18,103.51,barley
+Faridkot,South-western,Kharif,126,46,17,31.39,56.19,8.05,178.75,cotton
+Sri Muktsar Sahib,South-western,Rabi,67,36,9,17.63,51.03,7.54,77.58,mustard
+Ferozepur,South-western,Rabi,117,48,32,14.76,54.56,7.56,74.48,wheat
+Faridkot,South-western,Kharif,21,41,26,33.49,59.14,6.68,203.03,groundnut
+Hoshiarpur,Sub-mountainous,Kharif,113,54,40,27.15,75.14,5.61,894.21,maize
+SAS Nagar,Sub-mountainous,Kharif,115,45,51,29.75,87.19,6.7,1082.14,rice
+Bathinda,South-western,Kharif,45,24,20,34.3,50.57,7.62,140.57,bajra
+Kapurthala,Central plain,Rabi,148,80,100,14.49,73.83,6.13,106.27,potato
+Faridkot,South-western,Kharif,99,44,10,33.79,60.2,8.37,229.46,cotton
+Barnala,Central plain,Kharif,64,28,26,30.68,46.95,7.37,224.05,bajra
+Amritsar,Central plain,Rabi,73,37,18,17.69,47.6,6.94,93.29,mustard
+Ferozepur,South-western,Kharif,59,29,7,37.38,55.89,7.32,139.54,bajra
+Amritsar,Central plain,Kharif,24,43,17,34.4,63.96,7.13,349.37,mungbean
+Kapurthala,Central plain,Kharif,20,54,32,29.89,67.09,6.89,405.17,groundnut
+Sangrur,Central plain,Kharif,15,44,38,28.85,60.14,6.95,369.95,groundnut
+Tarn Taran,Central plain,Rabi,17,58,23,18.13,45.1,7.3,94.54,chickpea
+Gurdaspur,Sub-mountainous,Kharif,18,52,35,26.18,51.33,6.74,669.32,groundnut
+Mansa,South-western,Kharif,28,58,32,33.06,63.36,6.94,282.34,groundnut
+Malerkotla,Central plain,Rabi,143,74,110,15.24,70.01,5.96,84.29,potato
+Ludhiana,Central plain,Kharif,29,49,32,32.37,56.65,6.75,376.16,groundnut
+Mansa,South-western,Kharif,133,40,8,36.36,64.7,8.32,140.79,cotton
+Hoshiarpur,Sub-mountainous,Kharif,22,46,31,29.59,63.0,6.48,538.31,mungbean
+Rupnagar,Sub-mountainous,Kharif,18,50,32,28.13,65.09,5.93,477.53,groundnut
+Tarn Taran,Central plain,Rabi,122,51,43,18.9,54.95,7.35,120.66,wheat
+Sri Muktsar Sahib,South-western,Kharif,60,25,15,34.17,50.7,7.81,158.6,bajra
+Sangrur,Central plain,Rabi,79,37,18,21.53,39.85,8.22,77.48,mustard
+Moga,Central plain,Kharif,132,64,49,25.94,80.74,6.47,788.03,sugarcane
+Kapurthala,Central plain,Rabi,151,71,98,16.4,75.55,5.63,99.36,potato
+Ferozepur,South-western,Kharif,121,52,14,34.68,51.22,7.24,138.38,cotton
+Mansa,South-western,Kharif,54,32,14,35.6,47.09,8.45,131.02,bajra
+Kapurthala,Central plain,Rabi,131,77,124,20.68,70.62,7.07,101.26,potato
+Gurdaspur,Sub-mountainous,Kharif,129,58,64,25.56,83.1,6.87,1391.04,sugarcane
+Ludhiana,Central plain,Kharif,141,60,56,31.95,75.6,6.5,1058.34,sugarcane
+Pathankot,Sub-mountainous,Kharif,30,36,26,30.75,70.9,7.4,401.29,mungbean
+Mansa,South-western,Rabi,28,62,14,24.54,45.82,7.4,49.49,chickpea
+SAS Nagar,Sub-mountainous,Kharif,20,43,44,29.05,54.97,6.64,428.34,groundnut
+Sri Muktsar Sahib,South-western,Kharif,130,44,13,37.7,54.69,8.38,178.27,cotton
+SAS Nagar,Sub-mountainous,Kharif,102,48,52,25.39,66.42,5.78,677.4,maize
+Ferozepur,South-western,Kharif,41,21,5,31.55,47.64,8.19,145.21,bajra
+Ferozepur,South-western,Kharif,138,39,10,30.58,51.16,8.32,173.44,cotton
+Faridkot,South-western,Kharif,34,51,7,35.77,59.85,7.66,192.35,mungbean
+Mansa,South-western,Kharif,115,39,6,34.78,52.23,8.43,172.77,cotton
+Ferozepur,South-western,Kharif,30,44,12,35.03,61.41,7.7,197.49,mungbean
+Hoshiarpur,Sub-mountainous,Kharif,107,43,41,26.16,70.7,6.31,609.95,maize
+Faridkot,South-western,Rabi,67,33,20,20.36,49.27,7.83,50.2,mustard
+Bathinda,South-western,Rabi,21,66,16,24.12,46.83,7.76,71.73,chickpea
+Mansa,South-western,Kharif,34,46,15,29.53,61.55,7.5,194.0,mungbean
+Sangrur,Central plain,Kharif,112,56,38,26.13,86.04,7.18,831.91,sugarcane
+Gurdaspur,Sub-mountainous,Kharif,130,59,67,27.8,81.08,6.92,1327.84,sugarcane
+Amritsar,Central plain,Rabi,124,56,48,13.73,66.08,7.0,133.64,wheat
+Fazilka,South-western,Kharif,47,29,7,35.61,58.31,7.71,125.28,bajra
+Fatehgarh Sahib,Central plain,Kharif,24,36,19,32.44,69.03,7.56,298.76,mungbean
+Moga,Central plain,Kharif,109,48,39,29.72,82.01,6.98,839.09,rice
+Fazilka,South-western,Kharif,63,24,11,31.39,40.72,7.24,173.17,bajra
+Fatehgarh Sahib,Central plain,Kharif,131,44,19,31.66,55.25,7.81,310.61,cotton
+Tarn Taran,Central plain,Kharif,107,44,43,31.96,83.69,6.86,581.75,rice
+Patiala,Central plain,Kharif,108,53,36,29.33,81.98,7.37,810.96,rice
+Sri Muktsar Sahib,South-western,Kharif,119,51,10,35.72,53.56,7.83,170.89,cotton
+Patiala,Central plain,Kharif,121,45,16,27.52,48.02,8.04,316.09,cotton
+Ludhiana,Central plain,Rabi,133,69,129,18.01,74.64,6.41,104.36,potato
+Bathinda,South-western,Kharif,44,25,9,32.76,50.76,8.22,198.4,bajra
+Moga,Central plain,Kharif,110,55,43,28.62,85.18,6.41,662.79,rice
+Sangrur,Central plain,Rabi,104,47,31,15.88,60.17,7.02,104.21,wheat
+Ferozepur,South-western,Kharif,120,47,16,33.99,56.92,8.05,163.63,cotton
+Sangrur,Central plain,Rabi,62,26,31,15.84,49.31,8.0,70.57,barley
+Mansa,South-western,Rabi,27,52,17,21.24,48.82,7.55,80.82,chickpea
+Mansa,South-western,Rabi,87,38,15,16.96,43.22,8.2,65.72,mustard
+Fazilka,South-western,Kharif,31,39,11,33.47,59.39,7.0,159.4,mungbean
+Fazilka,South-western,Kharif,66,33,17,35.46,45.16,8.03,157.57,bajra
+Sri Muktsar Sahib,South-western,Rabi,25,64,15,20.35,51.15,7.51,62.5,chickpea
+Faridkot,South-western,Kharif,51,23,17,39.38,56.99,7.73,179.75,bajra
+Gurdaspur,Sub-mountainous,Rabi,121,62,109,18.8,63.78,5.92,54.34,potato
+Bathinda,South-western,Kharif,24,46,13,36.5,65.16,7.41,203.44,mungbean
+Fazilka,South-western,Rabi,82,39,10,15.52,50.07,8.33,54.23,mustard
+Patiala,Central plain,Rabi,121,77,113,16.57,62.54,6.58,70.6,potato
+Tarn Taran,Central plain,Kharif,117,46,46,32.13,89.47,7.11,729.01,rice
+Malerkotla,Central plain,Rabi,117,65,40,20.91,53.76,7.93,83.27,wheat
+Ferozepur,South-western,Kharif,81,48,24,31.56,77.51,6.98,331.74,maize
+Rupnagar,Sub-mountainous,Kharif,147,65,56,25.89,81.58,7.13,1209.51,sugarcane
+Barnala,Central plain,Kharif,114,51,49,28.28,64.21,6.25,484.79,maize
+Fatehgarh Sahib,Central plain,Kharif,50,24,18,32.76,44.03,8.18,285.66,bajra
+Ferozepur,South-western,Kharif,23,46,28,35.15,64.28,7.06,332.88,groundnut
+Amritsar,Central plain,Rabi,133,78,85,18.12,67.59,6.36,70.81,potato
+Malerkotla,Central plain,Kharif,22,40,24,31.58,67.24,7.33,424.03,mungbean
+Bathinda,South-western,Kharif,90,47,25,31.9,71.53,7.15,404.48,maize
+SAS Nagar,Sub-mountainous,Rabi,129,78,128,14.47,65.21,6.01,83.94,potato
+Sri Muktsar Sahib,South-western,Kharif,106,47,9,37.23,49.53,8.03,165.58,cotton
+Fazilka,South-western,Rabi,59,32,15,18.35,45.24,8.47,42.07,barley
+SBS Nagar,Sub-mountainous,Kharif,105,50,44,23.73,74.52,5.84,707.85,maize
+Sri Muktsar Sahib,South-western,Kharif,103,51,11,32.94,58.44,8.46,219.33,cotton
+Rupnagar,Sub-mountainous,Kharif,134,65,58,26.28,81.83,6.71,1122.97,sugarcane
+Faridkot,South-western,Rabi,24,59,17,22.24,52.69,7.44,57.49,chickpea
+Barnala,Central plain,Kharif,18,57,37,28.1,61.65,6.98,521.56,groundnut
+Tarn Taran,Central plain,Kharif,106,48,44,31.56,84.95,6.58,531.47,rice
+Rupnagar,Sub-mountainous,Kharif,32,48,30,28.06,65.55,7.22,499.36,mungbean
+Bathinda,South-western,Rabi,64,31,11,19.27,52.0,7.66,50.48,barley
+Faridkot,South-western,Rabi,49,37,20,17.99,48.79,8.08,56.25,barley
+Fatehgarh Sahib,Central plain,Kharif,137,59,54,28.4,73.33,6.95,797.36,sugarcane
+Ferozepur,South-western,Rabi,32,56,19,20.68,46.67,7.64,59.29,chickpea
+Faridkot,South-western,Kharif,108,54,12,37.26,51.81,7.88,191.38,cotton
+Sri Muktsar Sahib,South-western,Kharif,134,47,13,37.46,60.23,8.37,151.34,cotton
+Faridkot,South-western,Kharif,61,23,8,34.47,54.35,8.7,178.16,bajra
+SAS Nagar,Sub-mountainous,Kharif,32,47,28,29.34,66.8,7.13,563.2,mungbean
+Rupnagar,Sub-mountainous,Rabi,134,45,42,18.45,69.06,6.5,144.88,wheat
+Fazilka,South-western,Kharif,107,55,22,27.17,75.93,6.42,309.2,maize
+SAS Nagar,Sub-mountainous,Kharif,22,49,33,30.26,66.3,6.51,426.23,mungbean
+SBS Nagar,Sub-mountainous,Kharif,114,43,53,27.77,68.02,6.16,825.88,maize
+Faridkot,South-western,Kharif,112,45,6,34.17,61.05,8.36,203.54,cotton
+Fazilka,South-western,Kharif,26,52,23,29.28,57.15,6.98,238.26,groundnut
+Faridkot,South-western,Rabi,31,68,14,21.51,44.56,7.49,59.7,chickpea
+Fazilka,South-western,Rabi,82,39,10,21.29,52.53,7.48,67.21,mustard
+Ferozepur,South-western,Rabi,23,72,16,21.52,42.72,7.23,40.25,chickpea
+Fazilka,South-western,Rabi,34,61,13,21.08,50.19,7.87,79.62,chickpea
+Gurdaspur,Sub-mountainous,Kharif,144,59,57,26.46,72.55,6.6,994.05,sugarcane
+Sri Muktsar Sahib,South-western,Kharif,121,49,21,39.43,48.37,8.09,160.57,cotton
+Patiala,Central plain,Rabi,56,31,30,19.85,50.46,7.82,84.51,barley
+Malerkotla,Central plain,Rabi,27,65,28,19.33,44.1,7.03,50.57,chickpea
+Faridkot,South-western,Kharif,43,29,13,32.34,44.8,7.9,144.27,bajra
+Sri Muktsar Sahib,South-western,Kharif,26,44,14,29.37,59.77,7.03,189.76,mungbean
+Ferozepur,South-western,Kharif,97,47,33,28.28,72.04,6.94,227.03,maize
+Bathinda,South-western,Kharif,125,44,17,34.87,56.51,7.74,204.76,cotton
+Sangrur,Central plain,Rabi,103,46,36,19.6,61.56,6.97,103.55,wheat
+Ferozepur,South-western,Rabi,71,30,7,16.18,51.29,8.03,49.89,mustard
+Moga,Central plain,Kharif,95,51,47,30.59,82.56,6.72,713.41,rice
+Bathinda,South-western,Kharif,22,47,25,33.12,54.53,6.92,224.73,groundnut
+Kapurthala,Central plain,Kharif,108,37,26,31.0,50.55,7.61,324.95,cotton
+Hoshiarpur,Sub-mountainous,Kharif,95,50,40,26.18,69.01,6.29,594.81,maize
+Patiala,Central plain,Rabi,71,31,33,20.95,49.71,8.05,84.44,barley
+Faridkot,South-western,Kharif,61,28,8,37.58,58.23,7.85,175.76,bajra
+Ludhiana,Central plain,Kharif,20,45,16,32.43,64.03,7.16,340.14,mungbean
+SBS Nagar,Sub-mountainous,Kharif,89,48,52,26.37,75.41,6.11,799.67,maize
+Sri Muktsar Sahib,South-western,Rabi,77,32,21,22.49,43.26,8.8,46.54,barley
+Bathinda,South-western,Kharif,55,26,10,34.23,51.53,8.18,145.61,bajra
+Bathinda,South-western,Rabi,143,66,23,16.72,56.74,8.07,106.11,wheat
+Moga,Central plain,Kharif,64,27,22,30.93,56.45,7.4,169.34,bajra
+Fazilka,South-western,Kharif,41,25,13,30.97,51.23,8.27,134.61,bajra
+Patiala,Central plain,Rabi,86,42,21,16.06,43.32,7.84,74.46,mustard
+Faridkot,South-western,Kharif,99,37,39,34.1,81.73,7.65,500.35,rice
+Sri Muktsar Sahib,South-western,Rabi,103,58,33,21.12,58.54,7.66,101.33,wheat
+Sangrur,Central plain,Kharif,111,46,44,31.04,75.67,6.52,774.56,rice
+Hoshiarpur,Sub-mountainous,Rabi,130,56,50,18.39,59.34,7.04,111.66,wheat
+Fazilka,South-western,Kharif,28,46,28,34.4,66.57,7.42,249.77,groundnut
+Sri Muktsar Sahib,South-western,Kharif,42,21,16,37.41,50.23,8.25,135.37,bajra
+SBS Nagar,Sub-mountainous,Rabi,139,51,49,14.76,67.26,7.06,155.65,wheat
+Jalandhar,Central plain,Rabi,127,82,98,18.12,65.1,6.19,45.13,potato
+Sangrur,Central plain,Kharif,17,41,22,29.84,68.45,7.4,403.0,mungbean
+Faridkot,South-western,Kharif,108,49,9,39.74,64.17,8.27,144.17,cotton
+SBS Nagar,Sub-mountainous,Kharif,24,56,36,26.14,63.13,7.13,470.08,mungbean
+Faridkot,South-western,Kharif,105,48,12,36.82,55.3,8.01,150.44,cotton
+Sri Muktsar Sahib,South-western,Rabi,18,63,11,22.36,44.9,8.08,50.95,chickpea
+Bathinda,South-western,Rabi,90,32,19,21.97,43.05,7.87,86.51,mustard
+Ludhiana,Central plain,Rabi,60,35,27,17.31,46.66,8.04,57.0,barley
+Rupnagar,Sub-mountainous,Rabi,134,56,48,12.34,58.22,7.8,147.38,wheat
+Amritsar,Central plain,Rabi,78,45,18,17.62,59.34,7.73,55.66,mustard
+SBS Nagar,Sub-mountainous,Kharif,130,57,60,25.92,67.87,6.23,1458.92,sugarcane
+Fatehgarh Sahib,Central plain,Rabi,138,74,113,18.55,70.78,6.01,95.14,potato
+Moga,Central plain,Kharif,117,47,43,23.93,72.01,6.68,433.45,maize
+Pathankot,Sub-mountainous,Rabi,76,29,37,19.36,49.78,7.56,130.07,mustard
+SAS Nagar,Sub-mountainous,Kharif,103,49,49,28.15,74.67,6.62,760.17,maize
+SBS Nagar,Sub-mountainous,Rabi,113,51,50,17.39,60.26,7.17,106.95,wheat
+Gurdaspur,Sub-mountainous,Rabi,84,37,34,15.5,49.56,7.62,120.6,mustard
+Fatehgarh Sahib,Central plain,Kharif,133,48,43,31.54,86.15,6.2,883.59,rice
+Mansa,South-western,Rabi,76,35,23,16.35,48.28,7.74,54.64,barley
+Pathankot,Sub-mountainous,Kharif,105,47,44,24.02,68.37,5.91,713.69,maize
+Faridkot,South-western,Kharif,68,27,18,35.24,54.86,8.06,188.81,bajra
+Tarn Taran,Central plain,Rabi,146,88,88,19.24,70.39,5.98,81.27,potato
+Fazilka,South-western,Kharif,49,24,14,39.0,48.33,7.87,133.95,bajra
+SBS Nagar,Sub-mountainous,Rabi,142,56,46,15.22,57.4,6.76,139.45,wheat
+Moga,Central plain,Rabi,32,63,21,19.31,42.82,7.73,83.67,chickpea
+Ferozepur,South-western,Rabi,30,55,14,24.92,42.87,7.25,54.71,chickpea
+Bathinda,South-western,Kharif,53,24,11,38.09,54.79,7.95,188.14,bajra
+Ludhiana,Central plain,Rabi,23,62,23,15.07,47.58,7.43,36.3,chickpea
+Tarn Taran,Central plain,Rabi,127,74,112,19.49,69.77,5.99,74.68,potato
+Fazilka,South-western,Kharif,119,39,6,35.67,56.01,8.06,177.97,cotton
+SAS Nagar,Sub-mountainous,Rabi,72,32,35,21.24,58.16,7.36,69.56,mustard
+Sri Muktsar Sahib,South-western,Rabi,68,32,13,20.53,39.29,8.58,67.98,barley
+Mansa,South-western,Kharif,21,53,16,31.84,68.45,7.3,204.87,mungbean
+Ferozepur,South-western,Rabi,69,33,14,24.07,51.15,8.27,49.16,barley
+Fazilka,South-western,Kharif,55,27,19,35.45,51.77,7.57,197.91,bajra
+Jalandhar,Central plain,Rabi,25,63,26,21.82,48.06,7.27,82.78,chickpea
+Kapurthala,Central plain,Kharif,120,41,43,31.09,79.06,6.7,679.64,rice
+Amritsar,Central plain,Kharif,27,40,22,32.32,53.94,6.86,323.81,mungbean
+Faridkot,South-western,Kharif,56,26,16,36.06,49.22,7.78,159.26,bajra
+Sri Muktsar Sahib,South-western,Rabi,122,59,25,15.18,65.9,7.62,70.78,wheat
+Mansa,South-western,Kharif,44,32,12,36.61,47.57,7.82,123.21,bajra
+Jalandhar,Central plain,Rabi,116,52,37,17.61,66.12,7.3,105.91,wheat
+Bathinda,South-western,Rabi,62,38,12,22.42,54.83,7.91,52.23,mustard
+Pathankot,Sub-mountainous,Kharif,130,54,59,29.23,81.55,6.98,1240.45,sugarcane
+Sri Muktsar Sahib,South-western,Rabi,117,58,23,20.08,61.64,7.01,98.06,wheat
+Patiala,Central plain,Kharif,112,51,39,31.44,76.34,6.21,685.93,rice
+SAS Nagar,Sub-mountainous,Kharif,143,58,57,27.86,75.15,6.34,1058.96,sugarcane
+Sangrur,Central plain,Rabi,132,55,32,17.11,61.57,7.25,101.77,wheat
+Fazilka,South-western,Kharif,119,46,31,28.85,82.15,6.35,399.66,rice
+Fazilka,South-western,Kharif,24,48,34,35.25,58.39,7.59,234.02,groundnut
+Sri Muktsar Sahib,South-western,Kharif,54,28,16,31.6,45.21,7.52,201.52,bajra
+Jalandhar,Central plain,Rabi,67,34,25,18.7,49.87,7.16,81.99,mustard
+Kapurthala,Central plain,Rabi,127,53,48,19.23,65.74,7.6,90.45,wheat
+Faridkot,South-western,Kharif,26,59,21,31.18,69.18,7.19,249.91,groundnut
+Mansa,South-western,Rabi,65,34,19,19.79,57.4,8.38,49.79,barley
+Patiala,Central plain,Kharif,88,51,38,27.65,79.87,6.38,742.4,rice
+SAS Nagar,Sub-mountainous,Rabi,59,35,39,16.86,41.89,8.1,68.3,barley
+Ferozepur,South-western,Rabi,68,42,7,18.96,45.18,8.55,40.66,mustard
+Sri Muktsar Sahib,South-western,Kharif,20,55,35,35.62,56.4,7.52,272.34,groundnut
+Sangrur,Central plain,Kharif,95,45,43,27.63,86.24,6.8,722.08,rice
+Ludhiana,Central plain,Rabi,134,79,116,15.61,66.19,6.98,96.79,potato
+Hoshiarpur,Sub-mountainous,Kharif,136,61,66,29.16,76.82,6.65,1048.26,sugarcane
+Moga,Central plain,Rabi,68,33,24,13.29,44.27,8.08,77.97,mustard
+Ludhiana,Central plain,Rabi,85,38,23,22.7,49.89,7.64,101.19,mustard
+Moga,Central plain,Kharif,121,57,47,32.34,72.94,6.57,853.62,sugarcane
+Faridkot,South-western,Rabi,112,57,29,17.28,52.47,7.79,77.0,wheat
+Patiala,Central plain,Rabi,142,72,121,15.38,73.79,6.54,42.18,potato
+SAS Nagar,Sub-mountainous,Rabi,123,49,58,17.54,58.0,6.98,114.55,wheat
+Tarn Taran,Central plain,Rabi,77,42,30,18.05,49.56,7.81,62.97,mustard
+Moga,Central plain,Kharif,18,57,42,31.02,61.49,7.55,320.12,groundnut
+Sri Muktsar Sahib,South-western,Rabi,72,39,8,19.37,60.11,7.97,93.01,mustard
+Rupnagar,Sub-mountainous,Rabi,129,61,47,18.91,59.33,6.66,153.43,wheat
+Gurdaspur,Sub-mountainous,Kharif,137,51,63,24.04,80.84,6.93,1356.24,sugarcane
+SBS Nagar,Sub-mountainous,Kharif,133,60,66,29.63,76.83,7.22,1151.54,sugarcane
+Bathinda,South-western,Rabi,81,41,7,23.49,53.28,7.39,89.7,mustard
+Ferozepur,South-western,Rabi,24,55,8,22.15,41.97,7.49,59.38,chickpea
+Bathinda,South-western,Kharif,63,34,11,36.02,50.07,7.75,186.08,bajra
+Patiala,Central plain,Rabi,111,47,39,17.12,64.54,7.44,140.33,wheat
+Rupnagar,Sub-mountainous,Kharif,110,48,53,23.08,73.0,6.34,950.75,maize
+Sri Muktsar Sahib,South-western,Rabi,60,37,14,12.9,41.3,7.85,46.74,mustard
+Tarn Taran,Central plain,Rabi,63,30,26,17.54,49.73,8.06,51.86,barley
+Jalandhar,Central plain,Rabi,132,87,107,18.29,73.45,6.57,83.83,potato
+SAS Nagar,Sub-mountainous,Kharif,100,52,44,27.33,72.94,6.59,592.96,maize
+Faridkot,South-western,Kharif,116,55,17,39.82,49.42,8.35,151.24,cotton
+Mansa,South-western,Rabi,21,66,19,25.36,40.53,7.39,37.41,chickpea
+Ferozepur,South-western,Kharif,126,37,12,34.3,49.92,7.87,216.99,cotton
+Kapurthala,Central plain,Kharif,106,50,26,29.97,62.92,7.13,373.26,cotton
+Mansa,South-western,Rabi,76,38,14,23.84,50.43,7.23,62.19,mustard
+Mansa,South-western,Rabi,29,59,17,23.78,39.52,7.37,51.05,chickpea
+SBS Nagar,Sub-mountainous,Kharif,115,44,53,31.39,86.96,6.8,735.35,rice
+Pathankot,Sub-mountainous,Kharif,21,55,42,28.59,63.17,6.8,439.69,groundnut
+Mansa,South-western,Kharif,115,40,15,38.11,59.51,8.26,187.6,cotton
+Sangrur,Central plain,Kharif,19,51,27,30.86,71.9,7.06,444.82,mungbean
+Pathankot,Sub-mountainous,Kharif,96,53,50,27.7,60.01,6.15,686.16,maize
+Jalandhar,Central plain,Rabi,27,71,21,24.67,40.57,7.09,57.82,chickpea
+Fazilka,South-western,Rabi,20,62,16,17.54,40.95,6.78,46.43,chickpea
+Bathinda,South-western,Kharif,22,50,24,30.86,65.13,6.79,227.88,groundnut
+Jalandhar,Central plain,Kharif,53,28,23,32.96,50.44,7.46,179.07,bajra
+Sri Muktsar Sahib,South-western,Kharif,61,24,11,33.58,60.99,7.99,166.44,bajra
+Mansa,South-western,Rabi,15,65,20,25.93,50.78,7.28,63.38,chickpea
+Mansa,South-western,Rabi,65,35,17,18.89,61.23,8.59,67.48,barley
+Pathankot,Sub-mountainous,Kharif,98,46,44,28.79,62.03,6.3,684.33,maize
+Sri Muktsar Sahib,South-western,Rabi,76,29,20,23.04,53.88,8.4,54.45,barley
+Sri Muktsar Sahib,South-western,Kharif,124,46,12,32.32,53.77,8.06,194.47,cotton
+Mansa,South-western,Rabi,72,37,12,17.77,52.49,8.6,79.25,mustard
+Ludhiana,Central plain,Kharif,119,54,57,29.55,77.15,7.0,959.6,sugarcane
+Mansa,South-western,Kharif,106,43,15,33.5,59.19,7.79,159.98,cotton
+Malerkotla,Central plain,Rabi,71,29,25,21.47,47.13,8.49,47.65,barley
+Ludhiana,Central plain,Kharif,24,49,22,30.89,56.27,7.62,295.93,mungbean
+Ferozepur,South-western,Kharif,116,49,11,37.44,60.61,8.12,235.11,cotton
+Sri Muktsar Sahib,South-western,Rabi,61,36,15,16.77,52.4,7.77,51.7,barley
+Malerkotla,Central plain,Kharif,23,45,35,32.68,58.32,6.53,526.57,groundnut
+Patiala,Central plain,Rabi,152,72,90,18.31,70.24,6.42,79.64,potato
+Sri Muktsar Sahib,South-western,Kharif,110,44,30,33.24,77.79,6.93,384.38,rice
+Sri Muktsar Sahib,South-western,Rabi,24,67,15,23.08,42.29,7.63,58.02,chickpea
+Moga,Central plain,Kharif,107,52,49,29.63,67.69,6.29,612.2,maize
+Bathinda,South-western,Kharif,29,48,27,31.75,51.6,7.41,215.78,groundnut
+Mansa,South-western,Rabi,65,37,23,22.02,55.39,7.59,30.05,barley
+Patiala,Central plain,Kharif,115,58,44,24.08,75.28,7.38,930.48,sugarcane
+Fazilka,South-western,Kharif,25,44,9,34.78,64.89,7.93,214.13,mungbean
+Ludhiana,Central plain,Kharif,136,60,50,26.61,69.81,7.26,662.21,sugarcane
+Mansa,South-western,Kharif,25,49,16,29.52,63.95,7.58,195.05,mungbean
+Ludhiana,Central plain,Kharif,30,35,29,32.11,70.24,7.29,428.73,mungbean
+Mansa,South-western,Kharif,109,44,34,29.36,62.13,6.54,348.41,maize
+Faridkot,South-western,Rabi,81,34,10,16.63,54.31,8.53,85.71,mustard
+Mansa,South-western,Rabi,74,28,18,20.98,54.69,7.93,48.15,barley
+Mansa,South-western,Kharif,102,51,34,31.71,66.26,7.17,419.73,maize
+Mansa,South-western,Kharif,28,54,16,34.33,68.26,7.68,236.44,mungbean
+Amritsar,Central plain,Rabi,143,57,37,12.7,63.62,7.22,113.92,wheat
+Mansa,South-western,Kharif,18,47,22,31.18,52.84,6.93,328.53,groundnut
+Mansa,South-western,Kharif,104,56,9,37.48,59.36,7.82,211.17,cotton
+Hoshiarpur,Sub-mountainous,Kharif,28,49,30,32.65,59.67,6.84,537.07,mungbean
+Ferozepur,South-western,Kharif,24,56,27,28.48,66.83,7.65,252.06,groundnut
+Sri Muktsar Sahib,South-western,Kharif,104,51,16,32.73,50.98,7.67,154.3,cotton
+Moga,Central plain,Rabi,28,60,23,17.59,35.49,7.67,90.78,chickpea
+Fatehgarh Sahib,Central plain,Kharif,33,48,18,28.65,68.26,7.64,352.66,mungbean
+Faridkot,South-western,Kharif,124,40,11,34.41,56.56,8.38,139.04,cotton
+Sangrur,Central plain,Kharif,107,50,16,29.89,54.31,7.28,265.32,cotton
+SAS Nagar,Sub-mountainous,Kharif,131,58,61,27.3,70.91,6.4,1270.26,sugarcane
+Mansa,South-western,Rabi,141,82,124,19.37,67.8,6.6,69.7,potato
+Ludhiana,Central plain,Kharif,82,47,51,27.95,68.12,7.05,537.28,maize
+Mansa,South-western,Rabi,28,62,7,22.1,41.35,8.12,42.45,chickpea
+Fatehgarh Sahib,Central plain,Rabi,140,81,85,18.6,70.35,6.53,100.38,potato
+Ferozepur,South-western,Kharif,118,54,10,33.13,52.52,8.26,196.3,cotton
+Faridkot,South-western,Kharif,116,38,11,33.6,56.76,8.56,209.0,cotton
+Sri Muktsar Sahib,South-western,Rabi,25,61,16,20.58,43.49,7.21,46.89,chickpea
+Fatehgarh Sahib,Central plain,Rabi,80,37,26,18.74,44.43,7.51,120.68,mustard
+Sangrur,Central plain,Rabi,74,33,29,11.47,51.79,8.45,66.71,barley
+Rupnagar,Sub-mountainous,Kharif,25,50,36,31.64,65.08,5.85,488.26,groundnut
+Pathankot,Sub-mountainous,Rabi,132,71,121,16.88,62.75,5.54,112.22,potato
+Sangrur,Central plain,Kharif,128,46,38,27.14,84.12,7.28,649.05,rice
+Sri Muktsar Sahib,South-western,Rabi,113,48,20,19.04,71.84,7.35,91.06,wheat
+Barnala,Central plain,Kharif,18,51,42,29.63,57.94,7.29,378.53,groundnut
+Fazilka,South-western,Kharif,110,54,14,38.54,59.17,7.67,186.72,cotton
+Amritsar,Central plain,Rabi,125,49,46,18.76,63.84,7.09,92.37,wheat
+Fazilka,South-western,Kharif,138,57,41,30.68,73.71,7.33,419.14,sugarcane
+Ferozepur,South-western,Kharif,23,58,33,30.99,70.38,7.03,247.86,groundnut
+Faridkot,South-western,Kharif,116,37,31,33.01,89.28,7.11,462.66,rice
+Tarn Taran,Central plain,Kharif,104,49,40,32.71,78.39,6.69,861.43,rice
+Jalandhar,Central plain,Rabi,14,56,17,19.36,49.56,7.32,90.75,chickpea
+Bathinda,South-western,Kharif,19,57,23,31.29,61.12,7.6,231.9,groundnut
+SAS Nagar,Sub-mountainous,Kharif,28,51,33,28.88,62.96,7.27,562.13,mungbean
+Bathinda,South-western,Kharif,23,45,25,28.84,57.21,6.96,224.34,groundnut
+Sangrur,Central plain,Rabi,115,57,41,14.32,63.73,7.29,123.07,wheat
+Barnala,Central plain,Kharif,101,39,37,28.02,84.69,7.58,792.25,rice
+Mansa,South-western,Rabi,58,34,16,21.58,43.42,8.44,75.72,barley
+Tarn Taran,Central plain,Rabi,77,32,26,13.55,42.78,8.12,103.05,barley
+Amritsar,Central plain,Rabi,67,35,24,19.06,43.98,7.85,68.41,mustard
+Mansa,South-western,Rabi,76,43,6,16.43,52.02,7.93,86.85,mustard
+Barnala,Central plain,Kharif,19,48,18,30.62,60.66,6.96,401.06,mungbean
+Rupnagar,Sub-mountainous,Kharif,94,50,46,27.61,67.13,6.07,856.01,maize
+Faridkot,South-western,Rabi,18,53,6,19.6,40.53,7.39,49.61,chickpea
+Fazilka,South-western,Rabi,29,62,15,22.47,48.72,7.55,54.85,chickpea
+Malerkotla,Central plain,Rabi,129,66,104,18.93,63.52,5.74,76.33,potato
+Mansa,South-western,Rabi,18,62,16,22.38,46.63,7.4,47.58,chickpea
+Fazilka,South-western,Kharif,124,44,20,33.16,46.8,8.28,215.88,cotton
+Gurdaspur,Sub-mountainous,Kharif,27,42,33,30.99,59.1,6.66,490.65,mungbean
+Rupnagar,Sub-mountainous,Rabi,84,40,33,18.72,47.61,7.96,94.2,mustard
+Sri Muktsar Sahib,South-western,Rabi,76,36,11,25.48,47.21,7.6,72.41,mustard
+Gurdaspur,Sub-mountainous,Rabi,137,69,114,17.91,70.6,6.21,143.4,potato
+Malerkotla,Central plain,Kharif,20,53,31,29.76,64.73,6.33,543.47,groundnut
+Barnala,Central plain,Kharif,96,41,44,33.65,76.36,6.59,904.11,rice
+Fatehgarh Sahib,Central plain,Rabi,25,53,29,22.89,39.12,7.0,67.47,chickpea
+Bathinda,South-western,Kharif,25,53,29,33.61,67.84,6.88,262.78,groundnut
+Sangrur,Central plain,Kharif,118,42,39,30.36,83.63,6.07,826.92,rice
+Bathinda,South-western,Kharif,103,52,28,26.87,74.31,7.02,318.94,maize
+SBS Nagar,Sub-mountainous,Kharif,101,42,46,27.25,68.48,6.32,796.12,maize
+Sri Muktsar Sahib,South-western,Kharif,27,39,17,29.45,60.19,7.07,209.48,mungbean
+Rupnagar,Sub-mountainous,Kharif,101,50,51,28.93,86.0,6.26,1051.35,rice
+Faridkot,South-western,Kharif,44,29,14,33.63,60.02,8.59,170.36,bajra
+Fazilka,South-western,Rabi,90,44,13,22.7,55.16,8.2,60.5,mustard
+Hoshiarpur,Sub-mountainous,Rabi,74,36,27,18.45,48.76,8.06,118.37,barley
+Mansa,South-western,Kharif,107,56,23,29.54,72.76,6.24,337.17,maize
+Sri Muktsar Sahib,South-western,Kharif,58,29,13,32.96,49.73,7.99,131.93,bajra
+Ferozepur,South-western,Rabi,73,39,13,18.15,53.56,8.14,68.59,mustard
+Jalandhar,Central plain,Rabi,130,73,113,18.29,70.2,6.42,47.07,potato
+Ferozepur,South-western,Rabi,58,26,16,20.51,56.66,7.79,47.6,barley
+Rupnagar,Sub-mountainous,Kharif,99,49,48,29.38,72.58,6.34,828.29,maize
+Sri Muktsar Sahib,South-western,Rabi,50,29,21,13.52,49.06,8.18,54.31,barley
+Mansa,South-western,Rabi,66,27,19,17.91,47.8,7.93,76.39,barley
+Fatehgarh Sahib,Central plain,Rabi,22,66,22,19.1,48.67,7.74,58.13,chickpea
+Faridkot,South-western,Kharif,120,51,11,33.43,46.95,8.34,145.74,cotton
+Fazilka,South-western,Kharif,109,48,19,34.14,46.75,7.76,208.81,cotton
+Hoshiarpur,Sub-mountainous,Kharif,18,46,24,33.39,64.65,6.83,490.76,mungbean
+Rupnagar,Sub-mountainous,Kharif,24,46,40,29.61,59.74,6.1,450.62,groundnut
+Kapurthala,Central plain,Kharif,143,56,53,29.23,78.14,7.35,996.91,sugarcane
+Rupnagar,Sub-mountainous,Kharif,31,52,46,29.21,53.91,7.01,647.6,groundnut
+Ferozepur,South-western,Kharif,98,61,34,28.3,74.62,6.83,312.44,maize
+Ferozepur,South-western,Kharif,20,43,33,35.34,62.75,7.28,188.93,groundnut
+Fatehgarh Sahib,Central plain,Rabi,133,50,29,16.3,67.4,7.56,91.79,wheat
+Ferozepur,South-western,Rabi,80,43,9,22.28,49.82,7.51,84.81,mustard
+Ferozepur,South-western,Kharif,135,46,8,33.34,55.44,7.81,173.27,cotton
+SAS Nagar,Sub-mountainous,Kharif,116,48,52,26.45,73.08,6.53,732.79,maize
+Kapurthala,Central plain,Rabi,142,69,98,16.19,63.83,6.27,97.4,potato
+Bathinda,South-western,Rabi,87,43,17,19.18,41.57,8.68,74.36,mustard
+Faridkot,South-western,Kharif,119,52,12,34.71,55.2,7.84,132.14,cotton
+Ludhiana,Central plain,Rabi,34,63,24,17.23,41.27,7.63,72.21,chickpea
+Bathinda,South-western,Kharif,106,47,36,32.79,89.74,6.98,362.95,rice
+Tarn Taran,Central plain,Rabi,63,37,22,17.83,58.14,8.21,64.81,mustard
+Moga,Central plain,Kharif,130,70,57,27.14,71.0,6.97,693.85,sugarcane
+Mansa,South-western,Kharif,42,35,7,36.92,52.7,8.06,118.03,bajra
+Barnala,Central plain,Rabi,113,55,41,16.22,50.87,7.66,83.57,wheat
+Fazilka,South-western,Rabi,31,66,16,17.91,49.46,6.99,59.39,chickpea
+SBS Nagar,Sub-mountainous,Rabi,22,61,36,19.03,36.25,6.82,66.9,chickpea
+Faridkot,South-western,Kharif,68,27,17,34.32,53.47,8.35,159.47,bajra
+SBS Nagar,Sub-mountainous,Rabi,138,60,105,16.06,73.39,6.81,111.14,potato
+Fazilka,South-western,Rabi,123,61,30,19.05,61.5,7.22,92.88,wheat
+Ferozepur,South-western,Kharif,28,41,12,35.38,67.21,7.07,193.73,mungbean
+Mansa,South-western,Kharif,58,30,9,39.18,50.2,8.24,161.88,bajra
+Ferozepur,South-western,Kharif,107,49,31,34.92,85.2,6.67,421.32,rice
+Sri Muktsar Sahib,South-western,Kharif,23,50,7,31.35,63.9,7.72,221.42,mungbean
+Fazilka,South-western,Kharif,119,40,14,35.55,56.92,7.95,217.14,cotton
+Ferozepur,South-western,Rabi,59,32,19,22.99,52.0,8.04,67.22,barley
+Malerkotla,Central plain,Rabi,122,65,45,15.62,58.19,7.05,117.73,wheat
+SAS Nagar,Sub-mountainous,Kharif,130,58,48,28.04,73.45,6.24,1126.73,sugarcane
+Moga,Central plain,Kharif,124,45,46,31.47,82.22,6.86,835.86,rice
+Malerkotla,Central plain,Kharif,104,53,42,31.8,84.36,6.54,551.69,rice
+Pathankot,Sub-mountainous,Kharif,129,60,52,26.38,79.36,6.74,1442.83,sugarcane
+Faridkot,South-western,Kharif,110,46,16,36.13,62.02,7.31,196.28,cotton
+Pathankot,Sub-mountainous,Rabi,124,53,47,18.37,51.95,7.2,133.45,wheat
+Kapurthala,Central plain,Kharif,129,50,49,25.9,81.46,7.02,884.34,sugarcane
+Faridkot,South-western,Rabi,25,57,12,23.72,49.69,7.87,52.17,chickpea
+Fazilka,South-western,Kharif,31,49,12,29.31,70.8,7.72,257.16,mungbean
+SAS Nagar,Sub-mountainous,Rabi,133,63,118,12.32,68.58,5.88,119.72,potato
+SAS Nagar,Sub-mountainous,Kharif,115,53,46,29.05,85.55,5.89,739.81,rice
+Barnala,Central plain,Kharif,111,46,41,32.86,81.42,7.05,747.67,rice
+Sri Muktsar Sahib,South-western,Rabi,58,33,22,18.24,57.0,7.41,70.78,barley
+Sri Muktsar Sahib,South-western,Kharif,18,44,11,31.2,66.69,6.96,210.97,mungbean
+Ferozepur,South-western,Kharif,129,36,5,33.14,48.49,7.8,217.91,cotton
+Hoshiarpur,Sub-mountainous,Kharif,99,53,47,25.88,66.13,6.27,634.85,maize
+Pathankot,Sub-mountainous,Kharif,127,64,54,28.23,79.41,6.62,1123.06,sugarcane
+SBS Nagar,Sub-mountainous,Kharif,135,58,64,25.64,70.2,6.29,1210.05,sugarcane
+Hoshiarpur,Sub-mountainous,Kharif,87,51,49,26.72,72.43,6.34,911.0,maize
+Ferozepur,South-western,Rabi,75,43,14,16.9,49.9,7.56,76.28,mustard
+Moga,Central plain,Rabi,120,72,117,19.79,71.58,6.25,109.31,potato
+Sri Muktsar Sahib,South-western,Rabi,78,32,18,16.99,45.01,8.71,67.57,barley
+Ferozepur,South-western,Kharif,56,23,17,34.27,38.59,7.7,126.48,bajra
+Moga,Central plain,Rabi,75,44,26,23.34,40.17,7.55,71.45,mustard
+Malerkotla,Central plain,Rabi,29,72,23,18.26,38.22,7.14,75.07,chickpea
+Barnala,Central plain,Kharif,22,56,32,33.71,70.2,7.02,516.72,groundnut
+Bathinda,South-western,Kharif,26,53,6,32.91,72.05,7.3,195.11,mungbean
+Mansa,South-western,Rabi,29,61,16,24.51,43.93,7.21,59.62,chickpea
+Amritsar,Central plain,Kharif,103,45,38,26.33,73.49,7.0,572.27,maize
+Sangrur,Central plain,Rabi,77,36,32,17.17,51.39,8.0,105.83,barley
+Mansa,South-western,Kharif,107,44,33,32.33,84.29,7.61,400.21,rice
+Mansa,South-western,Rabi,76,33,11,19.38,51.88,7.75,39.23,mustard
+Malerkotla,Central plain,Rabi,143,74,117,20.98,62.02,6.32,83.23,potato
+Sri Muktsar Sahib,South-western,Kharif,138,44,6,32.59,53.37,7.25,165.8,cotton
+Amritsar,Central plain,Rabi,73,34,24,18.17,57.85,8.11,81.79,mustard
+Malerkotla,Central plain,Kharif,58,27,26,32.6,58.07,8.3,214.87,bajra
+Malerkotla,Central plain,Rabi,61,39,28,18.5,57.32,7.63,81.15,barley
+SBS Nagar,Sub-mountainous,Kharif,100,43,39,27.98,67.17,6.08,751.82,maize
+Faridkot,South-western,Rabi,75,41,16,20.24,52.55,8.53,81.09,mustard
+Sangrur,Central plain,Kharif,24,53,22,34.18,59.2,6.83,361.74,mungbean
+Jalandhar,Central plain,Kharif,118,48,20,29.37,53.36,7.7,366.86,cotton
+Hoshiarpur,Sub-mountainous,Kharif,130,60,59,27.01,69.33,6.34,959.87,sugarcane
+Ludhiana,Central plain,Kharif,106,40,38,30.83,76.86,7.0,883.01,rice
+Fazilka,South-western,Kharif,115,46,5,32.6,55.79,7.76,189.46,cotton
+Rupnagar,Sub-mountainous,Rabi,108,63,49,15.33,64.12,7.39,99.08,wheat
+Sangrur,Central plain,Kharif,132,56,54,30.47,72.1,7.05,1041.47,sugarcane
+Rupnagar,Sub-mountainous,Kharif,119,51,59,26.39,75.58,6.21,1053.0,sugarcane
+Fatehgarh Sahib,Central plain,Rabi,131,62,93,17.13,75.91,6.7,59.33,potato
+Malerkotla,Central plain,Rabi,63,30,27,14.56,45.33,7.5,74.43,barley
+Ludhiana,Central plain,Kharif,91,42,49,29.17,85.35,6.41,938.36,rice
+Rupnagar,Sub-mountainous,Kharif,120,61,60,27.79,75.79,6.72,1236.26,sugarcane
+Sangrur,Central plain,Rabi,126,65,98,20.48,68.55,6.97,80.41,potato
+Sri Muktsar Sahib,South-western,Rabi,14,50,9,22.14,47.65,7.54,52.73,chickpea
+Amritsar,Central plain,Rabi,68,41,24,23.39,49.69,7.36,89.01,mustard
+Mansa,South-western,Kharif,114,49,33,29.36,79.21,6.57,470.76,rice
+Ludhiana,Central plain,Rabi,138,69,113,18.83,70.48,6.2,81.17,potato
+Hoshiarpur,Sub-mountainous,Kharif,123,56,61,26.64,80.21,6.3,1279.38,sugarcane
+Kapurthala,Central plain,Rabi,124,52,42,17.76,53.19,7.87,88.01,wheat
+Fatehgarh Sahib,Central plain,Kharif,106,47,45,32.33,84.78,7.42,725.45,rice
+Ferozepur,South-western,Rabi,27,50,10,21.43,40.16,7.76,71.46,chickpea
+Ludhiana,Central plain,Kharif,20,59,35,31.62,59.59,6.34,536.27,groundnut
+SAS Nagar,Sub-mountainous,Kharif,86,60,48,29.58,59.4,6.2,729.19,maize
+Pathankot,Sub-mountainous,Kharif,112,45,50,29.28,79.86,6.08,1033.42,rice
+Pathankot,Sub-mountainous,Kharif,18,51,43,30.34,62.73,6.56,586.73,groundnut
+Sri Muktsar Sahib,South-western,Kharif,24,52,12,30.84,59.07,7.84,241.47,mungbean
+Jalandhar,Central plain,Rabi,121,73,114,20.2,63.69,5.74,112.66,potato
+Fatehgarh Sahib,Central plain,Kharif,96,46,46,30.22,80.71,6.21,742.36,rice
+Rupnagar,Sub-mountainous,Rabi,130,64,55,18.2,54.92,7.04,101.41,wheat
+Mansa,South-western,Kharif,21,50,17,33.51,57.98,7.65,177.19,mungbean
+Kapurthala,Central plain,Kharif,95,47,43,28.19,85.48,6.6,870.63,rice
+Sri Muktsar Sahib,South-western,Kharif,101,41,20,32.7,45.51,7.95,143.73,cotton
+SAS Nagar,Sub-mountainous,Kharif,23,50,38,28.32,63.44,7.1,475.25,groundnut
+Mansa,South-western,Kharif,33,42,14,35.36,70.49,7.84,255.97,mungbean
+SBS Nagar,Sub-mountainous,Kharif,129,58,55,27.29,70.11,6.79,1340.72,sugarcane
+Ferozepur,South-western,Kharif,98,43,36,32.25,75.1,6.76,348.5,rice
+Ferozepur,South-western,Rabi,119,53,28,23.33,58.79,7.51,120.54,wheat
+Kapurthala,Central plain,Kharif,25,54,20,30.69,64.13,7.59,317.07,mungbean
+Sangrur,Central plain,Kharif,19,43,28,28.59,62.65,6.56,345.13,mungbean
+Bathinda,South-western,Kharif,48,33,10,31.27,50.87,7.37,210.17,bajra
+Tarn Taran,Central plain,Rabi,137,83,86,17.86,63.93,6.69,70.95,potato
+Jalandhar,Central plain,Rabi,119,78,133,21.64,73.56,6.37,52.37,potato
+Bathinda,South-western,Kharif,59,25,12,33.73,54.07,8.2,132.53,bajra
+Ludhiana,Central plain,Kharif,30,48,26,33.04,72.69,6.89,285.46,mungbean
+Jalandhar,Central plain,Kharif,137,69,49,28.28,76.09,6.26,735.2,sugarcane
+SAS Nagar,Sub-mountainous,Rabi,56,35,42,18.78,45.21,7.79,68.38,barley
+Gurdaspur,Sub-mountainous,Kharif,92,56,54,26.38,61.66,5.78,891.75,maize
+Sangrur,Central plain,Rabi,79,41,22,16.41,44.16,7.99,60.13,mustard
+Sri Muktsar Sahib,South-western,Kharif,104,42,8,32.59,61.24,7.97,190.13,cotton
+Jalandhar,Central plain,Rabi,134,86,118,17.84,71.8,6.17,93.62,potato
+SBS Nagar,Sub-mountainous,Rabi,116,71,118,17.65,64.87,6.33,61.69,potato
+SBS Nagar,Sub-mountainous,Rabi,138,59,92,18.14,69.7,6.19,86.21,potato
+Hoshiarpur,Sub-mountainous,Rabi,17,62,30,18.4,43.83,6.83,104.37,chickpea
+Ferozepur,South-western,Rabi,135,72,103,20.39,60.9,6.21,56.82,potato
+Fazilka,South-western,Kharif,55,32,15,35.77,49.46,7.92,138.43,bajra
+Ludhiana,Central plain,Kharif,88,61,39,25.62,79.52,6.86,604.3,maize
+SAS Nagar,Sub-mountainous,Kharif,26,49,32,29.31,64.1,7.63,457.54,mungbean
+Patiala,Central plain,Kharif,89,49,35,28.7,72.6,6.63,727.45,maize
+Kapurthala,Central plain,Rabi,108,55,41,15.37,65.94,7.18,86.15,wheat
+Fatehgarh Sahib,Central plain,Rabi,28,62,23,15.87,43.43,6.99,59.44,chickpea
+Ferozepur,South-western,Kharif,55,35,8,32.71,51.53,7.7,121.64,bajra
+Malerkotla,Central plain,Rabi,60,30,17,17.33,50.31,7.87,72.25,mustard
+Sangrur,Central plain,Kharif,25,48,46,27.24,52.72,7.33,375.53,groundnut
+Mansa,South-western,Kharif,23,54,11,29.18,56.6,7.73,198.14,mungbean
+Kapurthala,Central plain,Kharif,128,50,27,37.31,53.37,8.25,286.74,cotton
+Fatehgarh Sahib,Central plain,Rabi,125,62,41,15.65,60.59,6.38,91.91,wheat
+Amritsar,Central plain,Kharif,103,50,43,31.25,82.75,6.27,642.18,rice
+Fazilka,South-western,Rabi,30,65,18,26.52,56.19,7.98,70.6,chickpea
+Faridkot,South-western,Kharif,119,42,12,32.84,51.79,7.4,201.32,cotton
+Sangrur,Central plain,Kharif,25,47,20,32.43,62.74,6.6,365.71,mungbean
+Faridkot,South-western,Rabi,63,30,14,16.04,40.26,7.84,76.1,barley
+Jalandhar,Central plain,Kharif,131,63,59,30.28,76.91,7.45,952.9,sugarcane
+Barnala,Central plain,Kharif,116,46,44,30.01,62.46,6.88,614.76,maize
+Barnala,Central plain,Rabi,124,83,123,18.27,62.45,5.93,68.91,potato
+Tarn Taran,Central plain,Kharif,29,53,22,29.8,65.7,7.9,331.65,mungbean
+Sri Muktsar Sahib,South-western,Rabi,126,54,33,23.22,56.82,7.84,85.68,wheat
+Fatehgarh Sahib,Central plain,Kharif,99,46,43,26.92,74.96,6.0,706.77,maize
+Pathankot,Sub-mountainous,Kharif,28,54,41,31.23,56.7,6.82,504.51,groundnut
+Rupnagar,Sub-mountainous,Rabi,118,81,107,18.74,72.86,5.88,61.1,potato
+Ferozepur,South-western,Kharif,20,58,32,30.73,62.76,6.43,299.37,groundnut
+Fazilka,South-western,Kharif,28,40,12,32.9,61.66,6.95,199.76,mungbean
+Sri Muktsar Sahib,South-western,Kharif,18,52,25,33.98,60.22,7.39,202.03,groundnut
+Jalandhar,Central plain,Kharif,139,63,54,28.81,80.57,6.59,974.25,sugarcane
+Mansa,South-western,Rabi,18,62,14,17.96,45.1,7.8,60.54,chickpea
+SBS Nagar,Sub-mountainous,Kharif,24,59,49,30.07,66.61,6.5,717.77,groundnut
+Sri Muktsar Sahib,South-western,Kharif,113,57,37,27.96,80.34,6.4,519.45,sugarcane
+Kapurthala,Central plain,Kharif,95,50,38,31.55,86.33,7.22,525.94,rice
+Sri Muktsar Sahib,South-western,Rabi,65,38,21,18.09,43.62,7.7,33.31,barley
+Rupnagar,Sub-mountainous,Kharif,89,48,56,24.74,67.51,6.92,924.73,maize
+SBS Nagar,Sub-mountainous,Rabi,69,37,32,13.98,53.25,7.36,102.69,mustard
+Tarn Taran,Central plain,Rabi,123,75,111,17.15,79.04,6.56,48.63,potato
+Bathinda,South-western,Rabi,69,34,13,19.22,46.78,8.65,65.06,barley
+Sri Muktsar Sahib,South-western,Rabi,24,67,8,20.95,48.61,7.55,65.68,chickpea
+Barnala,Central plain,Kharif,82,49,44,29.52,79.5,6.63,535.04,maize
+Mansa,South-western,Kharif,60,20,17,38.62,49.99,7.82,175.56,bajra
+Sri Muktsar Sahib,South-western,Kharif,56,31,18,34.81,52.85,7.93,118.32,bajra
+Moga,Central plain,Rabi,142,58,39,13.66,61.73,7.7,101.87,wheat
+Pathankot,Sub-mountainous,Rabi,111,56,55,15.12,62.68,6.59,172.12,wheat
+Faridkot,South-western,Rabi,65,40,17,18.84,45.97,7.93,63.4,mustard
+Ferozepur,South-western,Rabi,26,67,8,25.61,50.55,7.98,63.59,chickpea
+Barnala,Central plain,Kharif,102,41,49,31.65,87.56,6.41,747.49,rice
+Ferozepur,South-western,Kharif,118,47,14,34.39,46.93,7.79,235.71,cotton
+Sri Muktsar Sahib,South-western,Kharif,130,44,6,36.02,50.05,7.66,152.05,cotton
+Mansa,South-western,Rabi,72,31,11,19.55,41.43,7.83,70.19,mustard
+Hoshiarpur,Sub-mountainous,Kharif,26,50,52,29.34,68.35,6.77,479.41,groundnut
+Hoshiarpur,Sub-mountainous,Rabi,145,75,112,12.98,64.25,5.73,91.73,potato
+Moga,Central plain,Kharif,126,59,48,29.58,76.34,6.97,919.06,sugarcane
+Ferozepur,South-western,Kharif,120,47,9,35.67,44.17,7.73,202.24,cotton
+Gurdaspur,Sub-mountainous,Kharif,144,53,59,27.24,71.62,5.95,1284.75,sugarcane
+Sangrur,Central plain,Kharif,20,46,30,32.61,64.58,6.41,437.87,groundnut
+SBS Nagar,Sub-mountainous,Kharif,29,54,33,34.18,69.07,7.04,548.29,mungbean
+Tarn Taran,Central plain,Kharif,48,26,26,32.08,42.57,7.9,233.5,bajra
+Kapurthala,Central plain,Rabi,124,52,43,17.32,59.1,6.48,71.95,wheat
+Jalandhar,Central plain,Rabi,136,78,106,21.7,73.61,6.27,56.64,potato
+Hoshiarpur,Sub-mountainous,Kharif,114,48,47,26.81,65.98,5.91,674.99,maize
+Pathankot,Sub-mountainous,Kharif,120,69,47,23.9,69.47,7.22,1156.88,sugarcane
+Barnala,Central plain,Kharif,121,44,38,31.16,81.98,7.25,652.63,rice
+Amritsar,Central plain,Kharif,23,42,39,31.69,59.12,6.68,353.74,groundnut
+SAS Nagar,Sub-mountainous,Rabi,129,72,114,15.91,74.24,6.11,132.52,potato
+Mansa,South-western,Kharif,23,48,5,32.0,60.44,7.27,187.06,mungbean
+Bathinda,South-western,Kharif,111,47,14,33.03,57.61,7.81,144.56,cotton
+Ferozepur,South-western,Rabi,61,32,15,13.2,51.69,8.06,80.42,barley
+Sangrur,Central plain,Kharif,126,62,60,29.38,83.54,6.9,933.89,sugarcane
+Barnala,Central plain,Kharif,19,43,24,32.63,67.91,7.33,382.82,mungbean
+Barnala,Central plain,Rabi,138,67,98,17.55,67.63,5.83,88.35,potato
+Kapurthala,Central plain,Rabi,105,47,46,16.39,67.9,7.32,109.44,wheat
+Ferozepur,South-western,Kharif,130,47,8,31.35,55.14,8.17,140.41,cotton
+Pathankot,Sub-mountainous,Kharif,96,43,49,25.57,68.53,6.1,713.51,maize
+Moga,Central plain,Rabi,126,74,126,13.29,61.16,6.09,40.67,potato
+Amritsar,Central plain,Rabi,138,84,102,17.55,69.3,6.83,105.91,potato
+Moga,Central plain,Kharif,28,41,20,29.06,55.82,7.43,324.57,mungbean
+Ferozepur,South-western,Rabi,55,35,23,20.51,43.78,8.03,75.4,barley
+Faridkot,South-western,Kharif,99,38,39,28.05,72.53,6.34,347.64,maize
+Ferozepur,South-western,Kharif,122,59,33,33.78,74.67,6.59,577.35,sugarcane
+Mansa,South-western,Kharif,112,46,33,31.79,73.71,6.91,328.86,maize
+Amritsar,Central plain,Rabi,134,79,96,14.97,67.3,6.34,95.24,potato
+Gurdaspur,Sub-mountainous,Kharif,146,62,58,27.34,78.55,6.84,991.35,sugarcane
+Bathinda,South-western,Kharif,21,42,27,31.43,63.01,6.84,277.07,groundnut
+Rupnagar,Sub-mountainous,Kharif,128,66,61,26.6,82.79,6.68,1297.82,sugarcane
+Moga,Central plain,Kharif,116,49,41,29.5,83.16,6.41,713.13,rice
+Mansa,South-western,Rabi,27,56,13,20.53,40.65,7.76,54.79,chickpea
+Barnala,Central plain,Rabi,127,73,109,18.24,79.26,6.2,71.62,potato
+Kapurthala,Central plain,Kharif,18,55,20,32.54,64.18,6.52,336.65,mungbean
+Ludhiana,Central plain,Rabi,69,30,29,18.41,45.26,8.6,90.34,barley
+Amritsar,Central plain,Rabi,146,87,95,17.17,68.64,5.9,92.72,potato
+Pathankot,Sub-mountainous,Kharif,99,45,50,29.42,76.32,6.57,794.25,maize
+Gurdaspur,Sub-mountainous,Kharif,128,60,51,25.19,70.84,6.54,1126.38,sugarcane
+Mansa,South-western,Rabi,61,34,18,18.44,49.79,8.61,48.16,barley
+Gurdaspur,Sub-mountainous,Rabi,120,79,110,15.48,73.84,6.05,101.65,potato
+Tarn Taran,Central plain,Rabi,70,32,21,24.55,46.62,8.03,60.63,mustard
+Kapurthala,Central plain,Rabi,126,47,39,17.26,58.94,6.93,100.5,wheat
+Fatehgarh Sahib,Central plain,Kharif,24,48,36,31.6,55.58,6.32,433.38,groundnut
+Mansa,South-western,Rabi,82,42,12,18.78,52.3,8.13,94.36,mustard
+Tarn Taran,Central plain,Rabi,77,41,21,11.49,46.24,7.27,81.47,mustard
+Patiala,Central plain,Kharif,120,46,22,33.71,59.02,7.8,357.09,cotton
+Pathankot,Sub-mountainous,Kharif,18,49,40,32.45,62.9,6.52,558.53,groundnut
+Malerkotla,Central plain,Kharif,111,48,40,31.89,81.22,6.92,891.88,rice
+Sri Muktsar Sahib,South-western,Kharif,21,48,25,35.47,62.01,7.1,250.28,groundnut
+Mansa,South-western,Rabi,107,61,36,16.8,64.73,7.46,74.55,wheat
+Mansa,South-western,Kharif,61,31,15,35.85,46.9,8.58,159.85,bajra
+Sri Muktsar Sahib,South-western,Rabi,20,75,11,18.1,35.94,7.11,49.16,chickpea
+Ferozepur,South-western,Kharif,47,32,13,39.3,54.07,7.48,109.24,bajra
+Ferozepur,South-western,Kharif,25,46,18,29.92,57.83,6.96,279.54,groundnut
+Rupnagar,Sub-mountainous,Kharif,90,45,48,26.27,81.84,6.66,845.74,rice
+Ludhiana,Central plain,Kharif,114,48,43,28.86,80.47,6.36,757.08,rice
+SBS Nagar,Sub-mountainous,Rabi,128,62,121,15.89,67.49,6.2,109.92,potato
+Rupnagar,Sub-mountainous,Kharif,90,51,57,24.97,68.8,5.97,779.44,maize
+Fazilka,South-western,Rabi,31,73,14,26.59,47.83,7.33,61.13,chickpea
+Bathinda,South-western,Kharif,30,46,14,37.23,67.33,7.69,168.14,mungbean
+Moga,Central plain,Kharif,116,53,40,28.6,69.48,6.1,390.94,maize
+Malerkotla,Central plain,Rabi,118,73,103,16.07,71.14,6.5,62.5,potato
+Gurdaspur,Sub-mountainous,Rabi,114,64,49,16.83,54.03,7.49,122.79,wheat
+Pathankot,Sub-mountainous,Kharif,21,52,52,30.42,60.34,6.2,501.69,groundnut
+Rupnagar,Sub-mountainous,Kharif,147,66,63,27.42,77.62,7.32,1205.05,sugarcane
+Fatehgarh Sahib,Central plain,Rabi,131,63,39,18.74,60.57,7.35,86.86,wheat
+Sri Muktsar Sahib,South-western,Rabi,86,35,12,23.84,53.86,7.79,47.46,mustard
+Kapurthala,Central plain,Rabi,124,61,130,18.65,75.26,6.36,74.37,potato
+Bathinda,South-western,Kharif,50,27,13,37.83,58.22,8.03,142.26,bajra
+Bathinda,South-western,Rabi,129,58,27,13.79,58.84,7.2,102.87,wheat
+Ferozepur,South-western,Kharif,27,46,17,28.72,59.24,6.78,236.34,groundnut
+Fazilka,South-western,Rabi,26,64,8,23.67,46.98,7.13,58.04,chickpea
+Jalandhar,Central plain,Kharif,51,26,21,30.05,52.32,7.58,315.41,bajra
+SAS Nagar,Sub-mountainous,Kharif,91,51,41,26.55,74.58,6.26,745.74,maize
+SBS Nagar,Sub-mountainous,Rabi,133,56,51,14.76,58.73,6.64,136.67,wheat
+Barnala,Central plain,Rabi,115,56,39,17.43,52.16,7.9,75.06,wheat
+Pathankot,Sub-mountainous,Rabi,133,51,44,12.22,64.04,7.52,117.13,wheat
+Amritsar,Central plain,Rabi,140,66,120,16.25,69.82,5.83,83.54,potato
+Barnala,Central plain,Kharif,146,51,54,26.78,71.73,6.63,925.18,sugarcane
+Ferozepur,South-western,Rabi,24,57,9,25.23,49.14,7.4,61.33,chickpea
+Mansa,South-western,Rabi,72,33,17,18.79,48.36,7.74,57.79,mustard
+Barnala,Central plain,Kharif,27,47,25,34.89,65.33,7.27,279.18,mungbean
+Ferozepur,South-western,Kharif,116,43,20,36.41,54.22,8.08,179.07,cotton
+Sri Muktsar Sahib,South-western,Rabi,112,75,90,19.61,65.01,6.82,68.25,potato
+Rupnagar,Sub-mountainous,Kharif,144,58,67,25.62,76.35,6.38,1409.09,sugarcane
+Kapurthala,Central plain,Rabi,20,67,18,24.14,47.38,6.75,95.96,chickpea
+Bathinda,South-western,Kharif,129,55,16,33.88,55.55,7.94,221.91,cotton
+Ferozepur,South-western,Kharif,19,42,33,35.43,50.71,7.1,289.23,groundnut
+Patiala,Central plain,Kharif,19,48,22,34.74,64.43,7.3,288.42,mungbean
+Sri Muktsar Sahib,South-western,Kharif,134,53,42,28.72,70.54,7.22,636.57,sugarcane
+Faridkot,South-western,Kharif,68,35,10,39.42,45.45,8.14,179.84,bajra
+Ferozepur,South-western,Kharif,105,45,27,34.32,78.19,6.96,447.1,rice
+Tarn Taran,Central plain,Kharif,103,46,43,29.47,80.59,6.59,655.88,rice
+Tarn Taran,Central plain,Kharif,23,42,17,35.28,71.55,7.3,412.63,mungbean
+Sri Muktsar Sahib,South-western,Rabi,68,37,13,24.03,45.58,8.3,54.82,mustard
+Amritsar,Central plain,Kharif,99,44,42,29.16,78.32,7.18,651.79,rice
+Sri Muktsar Sahib,South-western,Kharif,16,40,8,34.54,73.77,7.38,243.87,mungbean
+Tarn Taran,Central plain,Rabi,119,59,42,22.07,61.21,7.87,133.84,wheat
+Moga,Central plain,Rabi,112,51,31,15.2,59.7,7.66,71.61,wheat
+Ludhiana,Central plain,Kharif,97,54,41,28.0,67.97,5.85,452.31,maize
+Mansa,South-western,Rabi,76,36,12,22.94,49.33,7.47,38.34,mustard
+Rupnagar,Sub-mountainous,Kharif,103,56,43,27.99,73.09,6.35,737.44,maize
+Kapurthala,Central plain,Kharif,111,63,41,25.17,70.16,6.66,706.34,sugarcane
+Sri Muktsar Sahib,South-western,Kharif,48,23,9,35.37,50.34,8.42,172.17,bajra
+Sri Muktsar Sahib,South-western,Kharif,125,48,15,33.17,52.0,7.69,130.69,cotton
+Gurdaspur,Sub-mountainous,Kharif,133,55,65,27.57,81.07,6.73,1289.24,sugarcane
+Sri Muktsar Sahib,South-western,Rabi,17,65,13,20.41,43.48,7.08,64.52,chickpea
+Fazilka,South-western,Rabi,69,31,16,16.95,48.2,8.06,63.96,barley
+Pathankot,Sub-mountainous,Rabi,70,39,23,17.53,56.76,7.84,62.48,mustard
+Kapurthala,Central plain,Rabi,120,46,40,17.57,65.87,7.7,101.67,wheat
+Gurdaspur,Sub-mountainous,Rabi,79,31,34,14.1,55.58,7.11,75.57,mustard
+Faridkot,South-western,Kharif,21,54,19,32.56,63.25,7.55,271.15,groundnut
+Mansa,South-western,Rabi,72,29,17,15.46,57.91,8.26,52.49,barley
+Rupnagar,Sub-mountainous,Rabi,129,78,101,15.93,69.68,5.74,75.54,potato
+Kapurthala,Central plain,Kharif,95,42,44,30.24,80.76,7.56,707.45,rice
+Gurdaspur,Sub-mountainous,Rabi,142,82,88,17.54,63.66,6.06,49.63,potato
+Bathinda,South-western,Rabi,33,73,13,17.53,49.65,8.16,59.72,chickpea
+SAS Nagar,Sub-mountainous,Kharif,29,43,34,26.46,49.23,6.85,588.09,groundnut
+Mansa,South-western,Rabi,57,30,18,19.87,44.82,7.72,40.84,barley
+Sri Muktsar Sahib,South-western,Rabi,14,63,7,17.59,44.77,7.37,54.59,chickpea
+Bathinda,South-western,Rabi,28,64,16,25.18,39.02,7.56,51.48,chickpea
+Faridkot,South-western,Kharif,22,47,31,31.18,58.0,6.62,233.29,groundnut
+SAS Nagar,Sub-mountainous,Rabi,135,60,116,17.36,61.54,5.75,80.11,potato
+Sri Muktsar Sahib,South-western,Rabi,70,32,11,19.7,50.32,7.53,73.15,mustard
+Sangrur,Central plain,Kharif,112,45,41,28.39,89.91,6.15,613.46,rice
+Bathinda,South-western,Rabi,27,67,14,22.29,37.96,7.0,34.64,chickpea
+Sangrur,Central plain,Kharif,120,60,49,26.33,83.16,7.05,1076.41,sugarcane
+Ferozepur,South-western,Kharif,51,24,12,31.09,48.57,7.97,109.14,bajra
+Patiala,Central plain,Rabi,133,77,95,14.3,62.78,6.58,56.86,potato
+Kapurthala,Central plain,Rabi,130,73,112,15.42,70.69,5.78,69.31,potato
+Malerkotla,Central plain,Rabi,124,45,39,16.94,59.17,7.12,133.85,wheat
+Amritsar,Central plain,Kharif,20,48,37,30.68,62.11,6.08,471.73,groundnut
+Sri Muktsar Sahib,South-western,Rabi,28,62,10,23.98,37.17,7.37,54.09,chickpea
+Fazilka,South-western,Kharif,52,24,7,36.09,51.64,7.55,179.4,bajra
+Faridkot,South-western,Rabi,52,26,20,16.71,49.66,8.63,41.48,barley
+Gurdaspur,Sub-mountainous,Kharif,104,42,58,27.44,68.73,6.55,921.87,maize
+Sri Muktsar Sahib,South-western,Rabi,18,65,9,26.28,43.37,8.25,65.78,chickpea
+Sri Muktsar Sahib,South-western,Kharif,21,47,19,30.0,70.43,7.13,190.43,mungbean
+Mansa,South-western,Kharif,109,45,33,29.74,77.11,6.79,346.59,maize
+Malerkotla,Central plain,Rabi,80,39,22,15.55,48.16,7.44,125.8,mustard
+Pathankot,Sub-mountainous,Rabi,54,28,33,19.94,45.03,8.36,96.67,barley
+Jalandhar,Central plain,Kharif,130,41,22,36.57,57.78,7.48,348.7,cotton
+Pathankot,Sub-mountainous,Kharif,101,46,50,25.11,68.1,6.6,596.1,maize
+Fazilka,South-western,Rabi,30,61,18,21.28,44.24,7.93,34.27,chickpea
+Moga,Central plain,Rabi,131,74,115,18.03,73.24,6.73,86.14,potato
+Faridkot,South-western,Rabi,83,38,11,20.39,52.04,8.24,63.46,mustard
+Sri Muktsar Sahib,South-western,Rabi,67,40,20,22.59,49.67,8.0,57.54,barley
+Rupnagar,Sub-mountainous,Rabi,23,63,27,19.95,45.31,7.09,111.97,chickpea
+Hoshiarpur,Sub-mountainous,Rabi,124,87,124,16.87,65.02,5.92,124.22,potato
+Patiala,Central plain,Kharif,102,49,35,27.1,68.46,6.86,549.87,maize
+Amritsar,Central plain,Kharif,118,61,44,28.57,81.39,6.52,760.73,sugarcane
+Patiala,Central plain,Kharif,112,48,43,28.0,83.75,6.87,804.73,rice
+Mansa,South-western,Rabi,74,41,10,21.43,49.82,8.26,82.23,mustard
+Faridkot,South-western,Rabi,60,28,15,20.16,52.2,8.09,59.11,barley
+Fazilka,South-western,Kharif,21,47,32,32.09,55.27,7.31,293.12,groundnut
+Fazilka,South-western,Kharif,22,53,15,32.06,70.64,7.06,205.45,mungbean
+Sri Muktsar Sahib,South-western,Rabi,27,56,15,18.34,46.6,7.66,52.55,chickpea
+Sri Muktsar Sahib,South-western,Kharif,47,29,10,37.85,48.53,8.47,179.14,bajra
+Faridkot,South-western,Rabi,67,27,13,19.64,51.29,7.55,85.14,barley
+Tarn Taran,Central plain,Rabi,137,79,118,15.5,71.21,6.14,53.21,potato
+Malerkotla,Central plain,Kharif,109,65,46,25.43,77.31,7.24,710.29,sugarcane
+Mansa,South-western,Rabi,71,34,5,15.69,57.79,8.09,80.37,mustard
+Ferozepur,South-western,Kharif,120,43,10,33.64,51.93,8.09,229.74,cotton
+Bathinda,South-western,Kharif,41,20,16,35.27,39.16,7.96,114.86,bajra
+Kapurthala,Central plain,Rabi,60,32,26,13.83,52.24,8.07,88.54,barley
+Malerkotla,Central plain,Kharif,29,44,23,29.52,63.76,7.25,344.25,mungbean
+Fatehgarh Sahib,Central plain,Kharif,129,60,50,27.89,77.5,6.56,1086.47,sugarcane
+Sri Muktsar Sahib,South-western,Kharif,35,50,15,33.85,65.67,7.21,209.09,mungbean
+Tarn Taran,Central plain,Rabi,143,75,108,15.21,65.57,6.92,83.01,potato
+SBS Nagar,Sub-mountainous,Rabi,34,58,24,19.24,40.38,7.13,97.11,chickpea
+SBS Nagar,Sub-mountainous,Rabi,127,56,39,13.56,62.31,7.47,129.17,wheat
+Sangrur,Central plain,Kharif,118,35,26,34.91,44.6,8.19,319.22,cotton
+Kapurthala,Central plain,Kharif,125,66,59,31.12,76.93,7.49,645.32,sugarcane
+Moga,Central plain,Kharif,17,51,40,33.91,60.0,6.65,325.49,groundnut
+Ferozepur,South-western,Kharif,55,35,10,39.03,47.01,7.45,136.82,bajra
+Tarn Taran,Central plain,Kharif,119,50,50,27.17,83.93,6.1,756.47,rice
+Fazilka,South-western,Rabi,30,56,5,18.49,42.2,7.58,52.66,chickpea
+Bathinda,South-western,Rabi,127,58,33,18.16,62.28,7.38,107.84,wheat
+Malerkotla,Central plain,Kharif,129,64,48,26.71,78.9,7.13,810.98,sugarcane
+Bathinda,South-western,Kharif,66,23,12,35.31,41.07,7.79,144.04,bajra
+Sangrur,Central plain,Kharif,113,52,41,32.93,76.08,7.18,556.73,rice
+Jalandhar,Central plain,Kharif,124,64,60,29.6,69.49,6.36,967.68,sugarcane
+Fatehgarh Sahib,Central plain,Kharif,97,53,46,27.75,69.12,5.74,487.98,maize
+SAS Nagar,Sub-mountainous,Rabi,125,76,102,17.49,74.4,6.54,85.03,potato
+Ferozepur,South-western,Kharif,50,20,16,34.28,53.78,7.97,116.11,bajra
+Bathinda,South-western,Kharif,116,51,21,33.77,61.67,7.82,152.2,cotton
+Faridkot,South-western,Rabi,62,35,16,20.81,50.35,8.03,65.5,barley
+Mansa,South-western,Kharif,115,44,10,38.78,49.26,8.22,141.61,cotton
+Bathinda,South-western,Rabi,60,28,11,17.58,53.55,7.81,72.68,barley
+Bathinda,South-western,Rabi,125,76,84,17.53,70.51,6.86,82.27,potato
+Patiala,Central plain,Kharif,142,60,49,32.81,82.08,7.16,804.73,sugarcane
+Tarn Taran,Central plain,Kharif,122,61,50,28.4,70.95,6.82,749.25,sugarcane
+Mansa,South-western,Kharif,24,47,14,31.83,73.9,7.78,182.05,mungbean
+Ferozepur,South-western,Kharif,107,52,26,32.2,61.05,6.52,381.3,maize
+Hoshiarpur,Sub-mountainous,Rabi,139,74,102,17.52,68.16,5.7,125.01,potato
+Hoshiarpur,Sub-mountainous,Rabi,104,56,48,18.24,54.73,7.7,85.32,wheat
+Faridkot,South-western,Rabi,108,59,31,20.92,56.06,7.52,81.81,wheat
+SAS Nagar,Sub-mountainous,Kharif,27,51,51,33.46,62.01,5.88,557.15,groundnut
+Sri Muktsar Sahib,South-western,Kharif,111,41,10,34.94,50.62,8.14,163.34,cotton
+Barnala,Central plain,Rabi,70,40,25,15.86,47.71,7.77,105.67,mustard
+Sri Muktsar Sahib,South-western,Kharif,58,30,9,35.8,45.99,7.66,181.33,bajra
+SAS Nagar,Sub-mountainous,Kharif,114,47,49,24.88,64.2,5.92,812.9,maize
+Sri Muktsar Sahib,South-western,Rabi,23,61,9,17.45,41.5,7.75,42.25,chickpea
+Pathankot,Sub-mountainous,Rabi,119,52,47,13.93,60.49,6.99,129.93,wheat
+Mansa,South-western,Rabi,74,38,12,21.88,56.59,7.68,43.62,mustard
+Jalandhar,Central plain,Kharif,119,51,48,29.57,81.51,6.63,670.92,rice

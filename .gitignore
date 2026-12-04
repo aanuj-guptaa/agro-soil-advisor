@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# third-party reference datasets (kept locally, not redistributed)
+ml/datasets/Crop_recommendation.csv
+ml/datasets/Crop and fertilizer dataset.csv
+__pycache__/

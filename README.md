@@ -15,14 +15,31 @@ npm run build      # production build in dist/
 - `/`: landing page (problem, agro-climatic zones, how it works, soil health, model and data, team)
 - `/advisor`: the 3-step tool: district → soil and weather → ranked crops
 
-## Where the placeholders are (swap these when the Kaggle dataset is final)
+## Model and data (`ml/`)
 
-| What | File | Notes |
-|---|---|---|
-| Recommendation engine | `src/lib/engine.js` | Sample scoring with placeholder crop profiles. Replace `recommend()` with a call to the Flask/FastAPI backend. Keep the returned shape. Set `IS_SAMPLE_ENGINE = false` to hide the "sample" banner. |
-| Input ranges and Low/Medium/Good/High bands | `src/data/soil.js` | Currently follow the common Kaggle crop-recommendation schema. Update from the real dataset statistics. |
-| Model metrics, dataset name, row and class counts | `src/data/project.js` (`MODEL_STATS`, `DATASET`) | `null` shows as "—". |
-| District → zone mapping, coordinates | `src/data/regions.js` | 23 districts in 3 zones as in the report. |
+The crop recommendations come from a Random Forest trained on a synthetic Punjab dataset. It runs entirely in the
+browser; there is no backend.
+
+```bash
+python3 ml/datasets/tools/make_dataset_v2.py   # regenerate ml/datasets/punjab_crop_v2.csv (12,000 rows, 12 crops)
+python3 ml/training/train.py                   # compare 7 models, write plots + metrics, export public/model/*.json
+```
+
+| What | Where |
+|---|---|
+| Dataset + data card (how it was generated, limitations) | `ml/datasets/punjab_crop_v2.csv`, `ml/datasets/README.md` |
+| Training, model comparison, results summary | `ml/training/train.py`, `ml/training/README.md` |
+| Plots and metrics (comparison, confusion matrix, feature importance, learning curve) | `ml/training/results/` |
+| Exported model used by the site (trees + accuracy, crop profiles) | `public/model/model.json`, `public/model/meta.json` |
+| In-browser inference and explanations | `src/lib/engine.js` |
+
+Deployed model: 40-tree Random Forest, 90.8% accuracy and 99.9% top-3 accuracy on a held-out test set of 1,800 rows
+(5-fold CV over 7 algorithms in `ml/training/README.md`). The dataset is synthetic, so these figures show the pipeline
+works, not real-world accuracy. To use a better model or real data, re-run the two scripts above, or export any
+random forest in the same `model.json` format; the site picks it up without code changes.
+
+Inputs: soil N, P, K, pH (from the form), live temperature, humidity and 30-day rainfall (Open-Meteo), the district's
+agro-climatic zone, and the time of year.
 
 ## Live data
 

@@ -1,0 +1,562 @@
+{
+ "version": "rf-v2-2026-12-04",
+ "trained": "2026-12-04",
+ "dataset": {
+  "file": "punjab_crop_v2.csv",
+  "rows": 12000,
+  "crops": 12,
+  "train_rows": 10200,
+  "test_rows": 1800,
+  "synthetic": true
+ },
+ "features": [
+  "N",
+  "P",
+  "K",
+  "ph",
+  "temperature",
+  "humidity",
+  "rainfall",
+  "season_sin",
+  "season_cos",
+  "zone_central",
+  "zone_sub",
+  "zone_sw"
+ ],
+ "classes": [
+  "Barley",
+  "Chickpea",
+  "Cotton",
+  "Lentil",
+  "Maize",
+  "Moong",
+  "Mustard",
+  "Potato",
+  "Rice",
+  "Sugarcane",
+  "Sunflower",
+  "Wheat"
+ ],
+ "deployed": {
+  "model": "Random Forest (deployed)",
+  "trees": 40,
+  "max_depth": 10,
+  "min_samples_leaf": 15,
+  "cv_accuracy": 0.917,
+  "test_accuracy": 0.9078,
+  "test_f1_macro": 0.9074,
+  "test_top3": 0.9989,
+  "test_precision_macro": 0.9076,
+  "test_recall_macro": 0.9078
+ },
+ "comparison": [
+  {
+   "model": "Random Forest",
+   "cv_accuracy": 0.9222,
+   "cv_accuracy_sd": 0.0041,
+   "cv_f1_macro": 0.9221,
+   "cv_top3": 0.9985,
+   "test_accuracy": 0.9122,
+   "test_f1_macro": 0.9116,
+   "test_top3": 0.9994,
+   "train_seconds": 1.9
+  },
+  {
+   "model": "Gradient Boosting",
+   "cv_accuracy": 0.9164,
+   "cv_accuracy_sd": 0.0037,
+   "cv_f1_macro": 0.9164,
+   "cv_top3": 0.9979,
+   "test_accuracy": 0.9128,
+   "test_f1_macro": 0.9121,
+   "test_top3": 0.9972,
+   "train_seconds": 65.0
+  },
+  {
+   "model": "Logistic Regression",
+   "cv_accuracy": 0.9154,
+   "cv_accuracy_sd": 0.0074,
+   "cv_f1_macro": 0.9152,
+   "cv_top3": 0.9988,
+   "test_accuracy": 0.9083,
+   "test_f1_macro": 0.9074,
+   "test_top3": 0.9994,
+   "train_seconds": 1.5
+  },
+  {
+   "model": "Support Vector Machine",
+   "cv_accuracy": 0.9115,
+   "cv_accuracy_sd": 0.0054,
+   "cv_f1_macro": 0.9114,
+   "cv_top3": 0.998,
+   "test_accuracy": 0.9061,
+   "test_f1_macro": 0.9059,
+   "test_top3": 0.9978,
+   "train_seconds": 5.4
+  },
+  {
+   "model": "k-Nearest Neighbours",
+   "cv_accuracy": 0.8959,
+   "cv_accuracy_sd": 0.0072,
+   "cv_f1_macro": 0.8956,
+   "cv_top3": 0.9958,
+   "test_accuracy": 0.8889,
+   "test_f1_macro": 0.8883,
+   "test_top3": 0.9944,
+   "train_seconds": 0.6
+  },
+  {
+   "model": "Decision Tree",
+   "cv_accuracy": 0.8915,
+   "cv_accuracy_sd": 0.0063,
+   "cv_f1_macro": 0.8915,
+   "cv_top3": 0.9693,
+   "test_accuracy": 0.9017,
+   "test_f1_macro": 0.9016,
+   "test_top3": 0.9744,
+   "train_seconds": 0.2
+  },
+  {
+   "model": "Naive Bayes",
+   "cv_accuracy": 0.8264,
+   "cv_accuracy_sd": 0.0102,
+   "cv_f1_macro": 0.8107,
+   "cv_top3": 0.9947,
+   "test_accuracy": 0.8272,
+   "test_f1_macro": 0.8115,
+   "test_top3": 0.9972,
+   "train_seconds": 0.0
+  }
+ ],
+ "learning_curve": [
+  {
+   "rows": 244,
+   "val_accuracy": 0.7523
+  },
+  {
+   "rows": 489,
+   "val_accuracy": 0.8638
+  },
+  {
+   "rows": 979,
+   "val_accuracy": 0.8863
+  },
+  {
+   "rows": 2040,
+   "val_accuracy": 0.9037
+  },
+  {
+   "rows": 4080,
+   "val_accuracy": 0.9121
+  },
+  {
+   "rows": 6120,
+   "val_accuracy": 0.9143
+  },
+  {
+   "rows": 8160,
+   "val_accuracy": 0.917
+  }
+ ],
+ "profiles": {
+  "Barley": {
+   "season": "Rabi",
+   "mean": {
+    "N": 50.65,
+    "P": 34.82,
+    "K": 30.18,
+    "ph": 8.14,
+    "temperature": 23.31,
+    "humidity": 58.84,
+    "rainfall": 27.39
+   },
+   "std": {
+    "N": 12.52,
+    "P": 8.28,
+    "K": 7.45,
+    "ph": 0.39,
+    "temperature": 4.92,
+    "humidity": 11.4,
+    "rainfall": 39.86
+   },
+   "zones": {
+    "central": 0.274,
+    "sub": 0.0,
+    "sw": 0.726
+   }
+  },
+  "Chickpea": {
+   "season": "Rabi",
+   "mean": {
+    "N": 34.92,
+    "P": 65.06,
+    "K": 80.47,
+    "ph": 7.55,
+    "temperature": 23.64,
+    "humidity": 61.66,
+    "rainfall": 41.81
+   },
+   "std": {
+    "N": 10.46,
+    "P": 10.77,
+    "K": 8.33,
+    "ph": 0.49,
+    "temperature": 5.15,
+    "humidity": 12.37,
+    "rainfall": 61.14
+   },
+   "zones": {
+    "central": 0.145,
+    "sub": 0.234,
+    "sw": 0.621
+   }
+  },
+  "Cotton": {
+   "season": "Kharif",
+   "mean": {
+    "N": 114.33,
+    "P": 44.85,
+    "K": 22.04,
+    "ph": 8.08,
+    "temperature": 29.66,
+    "humidity": 34.63,
+    "rainfall": 11.15
+   },
+   "std": {
+    "N": 14.96,
+    "P": 10.31,
+    "K": 6.47,
+    "ph": 0.39,
+    "temperature": 4.74,
+    "humidity": 11.72,
+    "rainfall": 9.88
+   },
+   "zones": {
+    "central": 0.15,
+    "sub": 0.0,
+    "sw": 0.85
+   }
+  },
+  "Lentil": {
+   "season": "Rabi",
+   "mean": {
+    "N": 22.06,
+    "P": 64.74,
+    "K": 20.2,
+    "ph": 6.97,
+    "temperature": 21.81,
+    "humidity": 67.41,
+    "rainfall": 53.77
+   },
+   "std": {
+    "N": 7.54,
+    "P": 10.74,
+    "K": 5.1,
+    "ph": 0.45,
+    "temperature": 5.08,
+    "humidity": 11.68,
+    "rainfall": 75.95
+   },
+   "zones": {
+    "central": 0.322,
+    "sub": 0.586,
+    "sw": 0.092
+   }
+  },
+  "Maize": {
+   "season": "Kharif",
+   "mean": {
+    "N": 78.55,
+    "P": 49.93,
+    "K": 24.66,
+    "ph": 6.89,
+    "temperature": 31.6,
+    "humidity": 50.58,
+    "rainfall": 51.06
+   },
+   "std": {
+    "N": 17.01,
+    "P": 10.21,
+    "K": 7.42,
+    "ph": 0.44,
+    "temperature": 4.1,
+    "humidity": 16.74,
+    "rainfall": 69.06
+   },
+   "zones": {
+    "central": 0.417,
+    "sub": 0.486,
+    "sw": 0.097
+   }
+  },
+  "Moong": {
+   "season": "Zaid",
+   "mean": {
+    "N": 22.09,
+    "P": 47.25,
+    "K": 20.03,
+    "ph": 7.35,
+    "temperature": 24.7,
+    "humidity": 47.17,
+    "rainfall": 20.31
+   },
+   "std": {
+    "N": 7.25,
+    "P": 8.6,
+    "K": 5.47,
+    "ph": 0.46,
+    "temperature": 5.19,
+    "humidity": 14.42,
+    "rainfall": 19.87
+   },
+   "zones": {
+    "central": 0.502,
+    "sub": 0.106,
+    "sw": 0.392
+   }
+  },
+  "Mustard": {
+   "season": "Rabi",
+   "mean": {
+    "N": 60.3,
+    "P": 40.3,
+    "K": 30.24,
+    "ph": 7.86,
+    "temperature": 25.46,
+    "humidity": 61.95,
+    "rainfall": 61.87
+   },
+   "std": {
+    "N": 12.56,
+    "P": 8.56,
+    "K": 7.67,
+    "ph": 0.4,
+    "temperature": 4.97,
+    "humidity": 12.19,
+    "rainfall": 82.55
+   },
+   "zones": {
+    "central": 0.404,
+    "sub": 0.105,
+    "sw": 0.491
+   }
+  },
+  "Potato": {
+   "season": "Rabi",
+   "mean": {
+    "N": 94.57,
+    "P": 60.03,
+    "K": 75.63,
+    "ph": 6.82,
+    "temperature": 25.16,
+    "humidity": 68.39,
+    "rainfall": 93.45
+   },
+   "std": {
+    "N": 16.66,
+    "P": 10.66,
+    "K": 13.4,
+    "ph": 0.44,
+    "temperature": 4.85,
+    "humidity": 11.62,
+    "rainfall": 101.47
+   },
+   "zones": {
+    "central": 0.695,
+    "sub": 0.305,
+    "sw": 0.0
+   }
+  },
+  "Rice": {
+   "season": "Kharif",
+   "mean": {
+    "N": 84.94,
+    "P": 45.03,
+    "K": 39.73,
+    "ph": 7.32,
+    "temperature": 31.88,
+    "humidity": 62.3,
+    "rainfall": 90.14
+   },
+   "std": {
+    "N": 15.27,
+    "P": 10.37,
+    "K": 8.33,
+    "ph": 0.45,
+    "temperature": 4.11,
+    "humidity": 16.97,
+    "rainfall": 100.88
+   },
+   "zones": {
+    "central": 0.597,
+    "sub": 0.311,
+    "sw": 0.092
+   }
+  },
+  "Sugarcane": {
+   "season": "Annual",
+   "mean": {
+    "N": 100.32,
+    "P": 29.96,
+    "K": 49.85,
+    "ph": 7.05,
+    "temperature": 17.76,
+    "humidity": 66.53,
+    "rainfall": 35.81
+   },
+   "std": {
+    "N": 15.36,
+    "P": 8.61,
+    "K": 10.45,
+    "ph": 0.45,
+    "temperature": 4.74,
+    "humidity": 13.0,
+    "rainfall": 31.75
+   },
+   "zones": {
+    "central": 0.49,
+    "sub": 0.51,
+    "sw": 0.0
+   }
+  },
+  "Sunflower": {
+   "season": "Spring",
+   "mean": {
+    "N": 60.77,
+    "P": 50.08,
+    "K": 39.85,
+    "ph": 7.33,
+    "temperature": 13.86,
+    "humidity": 74.77,
+    "rainfall": 23.22
+   },
+   "std": {
+    "N": 12.49,
+    "P": 9.91,
+    "K": 8.67,
+    "ph": 0.46,
+    "temperature": 3.76,
+    "humidity": 11.92,
+    "rainfall": 22.99
+   },
+   "zones": {
+    "central": 0.572,
+    "sub": 0.326,
+    "sw": 0.102
+   }
+  },
+  "Wheat": {
+   "season": "Rabi",
+   "mean": {
+    "N": 80.07,
+    "P": 45.62,
+    "K": 45.31,
+    "ph": 7.61,
+    "temperature": 19.0,
+    "humidity": 66.49,
+    "rainfall": 21.74
+   },
+   "std": {
+    "N": 15.6,
+    "P": 10.73,
+    "K": 10.59,
+    "ph": 0.46,
+    "temperature": 5.9,
+    "humidity": 12.38,
+    "rainfall": 35.25
+   },
+   "zones": {
+    "central": 0.522,
+    "sub": 0.205,
+    "sw": 0.273
+   }
+  }
+ },
+ "per_crop": {
+  "Barley": {
+   "precision": 0.7195121951219512,
+   "recall": 0.7866666666666666,
+   "f1-score": 0.7515923566878981,
+   "support": 150.0
+  },
+  "Chickpea": {
+   "precision": 0.9933774834437086,
+   "recall": 1.0,
+   "f1-score": 0.9966777408637874,
+   "support": 150.0
+  },
+  "Cotton": {
+   "precision": 0.9864864864864865,
+   "recall": 0.9733333333333334,
+   "f1-score": 0.9798657718120806,
+   "support": 150.0
+  },
+  "Lentil": {
+   "precision": 0.9933774834437086,
+   "recall": 1.0,
+   "f1-score": 0.9966777408637874,
+   "support": 150.0
+  },
+  "Maize": {
+   "precision": 0.8689655172413793,
+   "recall": 0.84,
+   "f1-score": 0.8542372881355932,
+   "support": 150.0
+  },
+  "Moong": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1-score": 1.0,
+   "support": 150.0
+  },
+  "Mustard": {
+   "precision": 0.7058823529411765,
+   "recall": 0.64,
+   "f1-score": 0.6713286713286714,
+   "support": 150.0
+  },
+  "Potato": {
+   "precision": 0.9602649006622517,
+   "recall": 0.9666666666666667,
+   "f1-score": 0.9634551495016611,
+   "support": 150.0
+  },
+  "Rice": {
+   "precision": 0.8481012658227848,
+   "recall": 0.8933333333333333,
+   "f1-score": 0.8701298701298701,
+   "support": 150.0
+  },
+  "Sugarcane": {
+   "precision": 0.9865771812080537,
+   "recall": 0.98,
+   "f1-score": 0.9832775919732442,
+   "support": 150.0
+  },
+  "Sunflower": {
+   "precision": 0.9671052631578947,
+   "recall": 0.98,
+   "f1-score": 0.9735099337748344,
+   "support": 150.0
+  },
+  "Wheat": {
+   "precision": 0.8620689655172413,
+   "recall": 0.8333333333333334,
+   "f1-score": 0.847457627118644,
+   "support": 150.0
+  },
+  "accuracy": 0.9077777777777778,
+  "macro avg": {
+   "precision": 0.907643257920553,
+   "recall": 0.9077777777777779,
+   "f1-score": 0.9073508118491728,
+   "support": 1800.0
+  },
+  "weighted avg": {
+   "precision": 0.9076432579205531,
+   "recall": 0.9077777777777778,
+   "f1-score": 0.9073508118491727,
+   "support": 1800.0
+  }
+ }
+}
