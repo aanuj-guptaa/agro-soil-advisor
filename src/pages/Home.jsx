@@ -7,7 +7,8 @@ import Pipeline from '../components/Pipeline'
 import PunjabMap from '../components/PunjabMap'
 import SoilScene from '../components/SoilScene'
 import { BandBar, SoilGauge } from '../components/SoilGauge'
-import { ALGORITHMS, DATASET, MENTORS, MODEL_STATS, NEEDS, PROJECT, TEAM } from '../data/project'
+import { DATASET, MENTORS, NEEDS, PROJECT, TEAM } from '../data/project'
+import { modelInfo } from '../lib/engine'
 import { DISTRICTS, ZONES } from '../data/regions'
 import { DEMO_SECONDARY, SOIL_FIELDS } from '../data/soil'
 import { useScrollTo } from '../lib/scroll'
@@ -443,96 +444,108 @@ function SoilHealth() {
   )
 }
 
+function useModelMeta() {
+  const [meta, setMeta] = useState(null)
+  useEffect(() => {
+    let live = true
+    modelInfo().then((m) => live && setMeta(m))
+    return () => {
+      live = false
+    }
+  }, [])
+  return meta
+}
+
+const pct = (v, d = 1) => (v == null ? '—' : `${(v * 100).toFixed(d)}%`)
+
 function Model() {
-  const ratingDots = { High: 3, Medium: 2, Low: 1 }
+  const meta = useModelMeta()
+  const rows = meta?.comparison ?? []
+  const dep = meta?.deployed
+  const stats = [
+    { label: 'Accuracy', value: dep?.test_accuracy, hint: 'Held-out test set, 1,800 rows' },
+    { label: 'Top-3 accuracy', value: dep?.test_top3, hint: 'Right crop in the shortlist' },
+    { label: 'Macro F1', value: dep?.test_f1_macro, hint: 'Averaged over all 12 crops' },
+    { label: '5-fold CV', value: dep?.cv_accuracy, hint: 'Accuracy on the training split' },
+  ]
+  const lo = 0.6
+
   return (
     <section id="model" className="mx-auto max-w-[1320px] px-5 py-24 md:px-10 md:py-36">
       <SectionHead index="05" label="Model and data" title={['A forest of', 'small decisions.']}>
-        A Random Forest classifier is the working baseline: robust on noisy field data and explainable enough to show
-        which readings drove each result. Three other algorithms are trained on identical inputs for comparison.
+        We trained seven algorithms on the same 12,000 rows and compared them with 5-fold cross-validation. Random
+        Forest came out on top, and a compact 40-tree version of it now runs right here in your browser.
       </SectionHead>
 
-      <div className="mt-16 grid gap-6 lg:grid-cols-12">
+      <div className="mt-16 grid gap-12 lg:grid-cols-12">
         <Reveal className="min-w-0 lg:col-span-7">
-          <div className="overflow-x-auto rounded-[28px] border border-line">
-            <table className="w-full min-w-[560px] text-left">
-              <thead>
-                <tr className="border-b border-line bg-paper-2">
-                  {['Algorithm', 'Accuracy', 'Robustness', 'Speed', 'Explainable'].map((h) => (
-                    <th key={h} className="px-5 py-4 font-mono text-[0.68rem] font-normal uppercase tracking-wider text-muted">
-                      {h}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {ALGORITHMS.map((a, r) => (
-                  <motion.tr
-                    key={a.name}
-                    initial={{ opacity: 0 }}
-                    whileInView={{ opacity: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: r * 0.1 }}
-                    className="border-b border-line last:border-0"
-                  >
-                    <td className="px-5 py-4">
-                      <span className="block font-medium">{a.name}</span>
-                      <span className={`font-mono text-[0.68rem] ${a.role === 'Primary' ? 'text-leaf' : 'text-muted'}`}>{a.role}</span>
-                    </td>
-                    {['accuracy', 'robustness', 'speed', 'interpretability'].map((k) => (
-                      <td key={k} className="px-5 py-4">
-                        <span className="flex gap-1" title={a[k]}>
-                          {[1, 2, 3].map((d) => (
-                            <span key={d} className={`h-2 w-5 rounded-full ${d <= ratingDots[a[k]] ? 'bg-ink' : 'bg-paper-3'}`} />
-                          ))}
-                        </span>
-                      </td>
-                    ))}
-                  </motion.tr>
-                ))}
-              </tbody>
-            </table>
+          <div className="flex items-baseline justify-between border-b border-ink pb-3 font-mono text-[0.68rem] uppercase tracking-wider text-muted">
+            <span>Algorithm</span>
+            <span>Accuracy · top-3</span>
           </div>
-          <p className="mt-3 text-xs text-muted">Qualitative design-stage ratings from the literature survey, not measured results.</p>
+          <ol>
+            {(rows.length ? rows : Array.from({ length: 7 }, (_, i) => ({ model: `row${i}` }))).map((a, r) => (
+              <motion.li
+                key={a.model}
+                initial={{ opacity: 0, x: -12 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: r * 0.07, duration: 0.6, ease: EASE }}
+                className="grid grid-cols-[1fr_auto] items-center gap-x-6 gap-y-2 border-b border-line py-4"
+              >
+                <span className="flex items-baseline gap-3">
+                  <span className={a.cv_accuracy ? 'font-medium' : 'shimmer block h-4 w-40 rounded'}>{a.cv_accuracy ? a.model : ''}</span>
+                  {r === 0 && a.cv_accuracy && <span className="font-mono text-[0.62rem] text-leaf">deployed</span>}
+                </span>
+                <span className="font-mono text-sm tabular-nums">
+                  {pct(a.cv_accuracy)} <span className="text-muted">· {pct(a.cv_top3)}</span>
+                </span>
+                <span className="col-span-2 h-1 overflow-hidden rounded-full bg-paper-3">
+                  <motion.span
+                    className={`block h-full rounded-full ${r === 0 ? 'bg-leaf' : 'bg-ink/50'}`}
+                    initial={{ width: 0 }}
+                    whileInView={{ width: a.cv_accuracy ? `${((a.cv_accuracy - lo) / (1 - lo)) * 100}%` : 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.2 + r * 0.07, duration: 1, ease: EASE }}
+                  />
+                </span>
+              </motion.li>
+            ))}
+          </ol>
+          <p className="mt-3 text-xs text-muted">
+            5-fold cross-validation on 10,200 training rows. Bars start at 60%. Top-3 means the right crop was in the
+            model&rsquo;s first three suggestions.
+          </p>
         </Reveal>
 
-        <div className="grid min-w-0 gap-6 lg:col-span-5">
+        <div className="grid min-w-0 content-start gap-12 lg:col-span-5">
           <Reveal delay={0.1}>
-            <div className="rounded-[28px] border border-dashed border-ink/25 p-7">
-              <div className="flex items-center justify-between">
-                <span className="eyebrow text-muted">Evaluation</span>
-                <span className="rounded-full bg-wheat-light px-2.5 py-1 font-mono text-[0.62rem] text-ink">awaiting training</span>
-              </div>
-              <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-6">
-                {MODEL_STATS.map((s) => (
-                  <div key={s.label}>
-                    <dt className="text-sm text-ink-2">{s.label}</dt>
-                    <dd className="mt-1 font-display text-4xl text-ink/30">{s.value ?? '—'}</dd>
-                    <dd className="font-mono text-[0.65rem] text-muted">{s.hint}</dd>
-                  </div>
-                ))}
-              </dl>
+            <div className="flex items-baseline justify-between border-b border-ink pb-3">
+              <span className="eyebrow text-muted">Deployed model</span>
+              <span className="font-mono text-[0.62rem] text-muted">{dep ? `${dep.trees} trees · depth ${dep.max_depth}` : ''}</span>
             </div>
+            <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-7">
+              {stats.map((s) => (
+                <div key={s.label}>
+                  <dt className="text-sm text-ink-2">{s.label}</dt>
+                  <dd className="mt-1 font-display text-4xl">{pct(s.value)}</dd>
+                  <dd className="font-mono text-[0.65rem] text-muted">{s.hint}</dd>
+                </div>
+              ))}
+            </dl>
           </Reveal>
           <Reveal delay={0.2}>
-            <div className="rounded-[28px] bg-paper-2 p-7">
-              <div className="flex items-center justify-between">
-                <span className="eyebrow text-muted">Dataset</span>
-                <span className="font-mono text-[0.65rem] text-muted">{DATASET.source}</span>
-              </div>
-              <p className="mt-4 font-display text-2xl">{DATASET.name}</p>
-              <div className="mt-2 flex gap-6 font-mono text-xs text-muted">
-                <span>rows: {DATASET.rows ?? '—'}</span>
-                <span>crop classes: {DATASET.crops ?? '—'}</span>
-              </div>
-              <div className="mt-5 flex flex-wrap gap-1.5">
-                {DATASET.features.map((f) => (
-                  <span key={f} className="rounded-md border border-line bg-paper px-2 py-1 font-mono text-[0.7rem]">
-                    {f}
-                  </span>
-                ))}
-              </div>
+            <div className="flex items-baseline justify-between border-b border-ink pb-3">
+              <span className="eyebrow text-muted">Dataset</span>
+              <span className="font-mono text-[0.62rem] text-muted">{DATASET.source}</span>
             </div>
+            <p className="mt-5 font-display text-2xl">{DATASET.name}</p>
+            <p className="mt-2 text-sm text-ink-2">{DATASET.note}</p>
+            <div className="mt-3 flex gap-6 font-mono text-xs text-muted">
+              <span>rows: {DATASET.rows}</span>
+              <span>crop classes: {DATASET.crops}</span>
+            </div>
+            <p className="mt-4 font-mono text-[0.7rem] leading-relaxed text-muted">{DATASET.features.join(' · ')}</p>
           </Reveal>
         </div>
       </div>

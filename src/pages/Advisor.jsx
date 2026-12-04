@@ -10,7 +10,7 @@ import LiveWeather from '../components/LiveWeather'
 import { DISTRICTS, MAX_FIELD_KM, ZONES, districtById, nearestDistrict } from '../data/regions'
 import { getPosition } from '../lib/geo'
 import { SOIL_FIELDS, WEATHER_FIELDS, validate } from '../data/soil'
-import { IS_SAMPLE_ENGINE, recommend } from '../lib/engine'
+import { recommend } from '../lib/engine'
 import { useScrollTo } from '../lib/scroll'
 import { fetchWeather } from '../lib/weather'
 
@@ -530,12 +530,12 @@ function ResultStep({ district, place, field, soil, weather, results, loading, o
   return (
     <div className="grid gap-10 lg:grid-cols-12">
       <div className="lg:col-span-8">
-        {IS_SAMPLE_ENGINE && (
+        {top.source === 'fallback' && (
           <div className="mb-6 flex items-start gap-3 rounded-2xl border border-dashed border-wheat bg-wheat-light/40 px-4 py-3 text-sm">
-            <span className="mt-0.5 rounded-full bg-wheat px-2 py-0.5 font-mono text-[0.6rem]">sample</span>
+            <span className="mt-0.5 rounded-full bg-wheat px-2 py-0.5 font-mono text-[0.6rem]">offline</span>
             <span className="text-ink-2">
-              These results come from a placeholder scoring engine. They will be replaced by the trained model once the
-              dataset is finalised.
+              The trained model couldn’t be loaded, so these results come from a simpler profile-matching fallback.
+              Reload the page to try again.
             </span>
           </div>
         )}
@@ -560,8 +560,8 @@ function ResultStep({ district, place, field, soil, weather, results, loading, o
             </div>
             <div className="text-right">
               <span className="font-display text-6xl md:text-7xl">{top.match}</span>
-              <span className="ml-1 font-mono text-sm text-paper/50">/100</span>
-              <span className="block font-mono text-[0.68rem] text-paper/50">match score</span>
+              <span className="ml-1 font-mono text-sm text-paper/50">%</span>
+              <span className="block font-mono text-[0.68rem] text-paper/50">model confidence</span>
             </div>
           </div>
           <div className="relative mt-8 h-1.5 overflow-hidden rounded-full bg-paper/10">
@@ -621,7 +621,7 @@ function ResultStep({ district, place, field, soil, weather, results, loading, o
                   <span className="font-display text-2xl">{r.crop}</span>
                   <span className="hidden font-mono text-[0.68rem] text-muted sm:inline">{r.season}</span>
                 </span>
-                <span className="font-mono">{r.match}</span>
+                <span className="font-mono">{r.match}%</span>
               </div>
               <div className="mt-3 h-1 overflow-hidden rounded-full bg-paper-3">
                 <motion.div
@@ -632,8 +632,8 @@ function ResultStep({ district, place, field, soil, weather, results, loading, o
                 />
               </div>
               <p className="mt-3 text-sm text-muted">
-                Good fit on {r.supports.map(lower).join(' and ')}
-                {r.limits.length ? `, but ${r.limits.map((l) => `${lower(l.label)} is ${l.direction}`).join(', ')}` : ''}.
+                {r.supports.length ? `Good fit on ${r.supports.map(lower).join(' and ')}` : 'No reading is a close match'}
+                {r.limits.length ? `${r.supports.length ? ', but' : ';'} ${r.limits.map((l) => `${lower(l.label)} is ${l.direction}`).join(', ')}` : ''}.
               </p>
               <CropWindowLine crop={r.crop} />
             </motion.li>
@@ -773,7 +773,7 @@ export default function Advisor() {
   const headings = [
     ['Where is your field?', 'Choose your district. We’ll work out the agro-climatic zone for you.'],
     ['What does your soil say?', 'Enter the values from your soil health card. Weather is filled in automatically.'],
-    ['Here’s what fits your field.', 'Ranked by how well each crop matches your soil, weather and zone.'],
+    ['Here’s what fits your field.', 'Ranked by our Random Forest model from your soil, weather, zone and the time of year.'],
   ]
 
   return (

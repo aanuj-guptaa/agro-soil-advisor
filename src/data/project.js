@@ -73,25 +73,12 @@ export const PIPELINE = [
   },
 ]
 
-export const ALGORITHMS = [
-  { name: 'Random Forest', role: 'Primary', accuracy: 'High', robustness: 'High', speed: 'Medium', interpretability: 'Medium' },
-  { name: 'Support Vector Machine', role: 'Comparison', accuracy: 'High', robustness: 'Medium', speed: 'Medium', interpretability: 'Low' },
-  { name: 'Naive Bayes', role: 'Comparison', accuracy: 'Medium', robustness: 'Medium', speed: 'High', interpretability: 'Medium' },
-  { name: 'k-Nearest Neighbours', role: 'Comparison', accuracy: 'Medium', robustness: 'Low', speed: 'Medium', interpretability: 'High' },
-]
-
-// PLACEHOLDERS: fill these in once the Kaggle dataset and trained model are final.
-export const MODEL_STATS = [
-  { label: 'Accuracy', value: null, hint: 'Held-out test split' },
-  { label: 'Macro F1', value: null, hint: 'Averaged over all crop classes' },
-  { label: 'Precision', value: null, hint: 'Macro average' },
-  { label: 'Recall', value: null, hint: 'Macro average' },
-]
-
+// Dataset summary shown on the home page. Model accuracy figures are read live from public/model/meta.json.
 export const DATASET = {
-  name: 'Dataset to be finalised',
-  source: 'Kaggle (to be linked)',
-  rows: null,
-  crops: null,
-  features: ['N', 'P', 'K', 'pH', 'Temperature', 'Humidity', 'Rainfall', 'Agro-climatic zone'],
+  name: 'Punjab crop dataset v2',
+  source: 'Synthetic · generated',
+  note: 'Generated from PAU sowing calendars, Punjab climate normals and typical soil-test ranges, per agro-climatic zone. Real farm records will replace it when available.',
+  rows: '12,000',
+  crops: 12,
+  features: ['N', 'P', 'K', 'pH', 'Temperature', 'Humidity', 'Rainfall (30 days)', 'Agro-climatic zone', 'Time of year'],
 }
